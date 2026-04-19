@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAW - Hunderaseguide fra fødsel til voksenvesen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth.js"></script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #F0F4F8; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Under Development Banner -->
+    <div id="devBanner" class="bg-yellow-100 border-b-2 border-yellow-400 px-4 py-2 text-center text-sm text-yellow-800">
+        🚧 Denne siden er under utvikling
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <span class="text-3xl font-bold" style="color: #1B3A5C;">🐾</span>
+                    <span class="text-2xl font-bold" style="color: #1B3A5C;">PAW</span>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Raser</a>
+                    <a href="quiz.html" class="text-gray-700 hover:text-blue-600 transition">Quiz</a>
+                    <a href="#om" class="text-gray-700 hover:text-blue-600 transition">Om oss</a>
+                </div>
+
+                <!-- Auth Button -->
+                <div class="flex items-center space-x-3">
+                    <div id="userMenu" class="hidden flex items-center space-x-3">
+                        <img id="userPhoto" src="" alt="Bruker" class="w-8 h-8 rounded-full">
+                        <span id="userName" class="text-sm font-medium text-gray-700"></span>
+                        <button id="logoutBtn" class="px-4 py-2 rounded-lg text-white text-sm font-medium transition" style="background-color: #E8364F; hover: opacity-90;">Logg ut</button>
+                    </div>
+                    <button id="loginBtn" class="px-4 py-2 rounded-lg text-white text-sm font-medium transition" style="background-color: #2E75B6;">
+                        Logg inn
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="pt-28 pb-16 px-4" style="background: linear-gradient(135deg, #1B3A5C 0%, #2E75B6 100%);">
+        <div class="max-w-5xl mx-auto text-center text-white">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                Følg hundens utvikling
+                <br>
+                — uke for uke
+            </h1>
+            <p class="text-lg md:text-xl text-gray-100 mb-8 max-w-2xl mx-auto">
+                Lær alt om hundetkrasis fra fødsel til voksenvesen. Personalisert rådgivning, ernæring, helse og trening.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#breeds" class="px-8 py-3 rounded-lg font-semibold text-lg transition transform hover:scale-105" style="background-color: #E8364F; color: white;">
+                    Utforsk raser
+                </a>
+                <a href="quiz.html" class="px-8 py-3 rounded-lg font-semibold text-lg bg-white transition transform hover:scale-105" style="color: #1B3A5C;">
+                    Ta quizen
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works Section -->
+    <div class="py-16 px-4 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12" style="color: #1B3A5C;">Slik fungerer det</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-2xl" style="background-color: #F0F4F8;">
+                        🐕
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2" style="color: #1B3A5C;">Velg din rase</h3>
+                    <p class="text-gray-600">Søk blant rasene eller ta vår personaliserte quiz for å finne ditt perfekte match.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-2xl" style="background-color: #F0F4F8;">
+                        📅
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2" style="color: #1B3A5C;">Følg tidslinjen</h3>
+                    <p class="text-gray-600">Se detaljert informasjon om hver utviklingsperiode fra nybakt valp til voksen hund.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-2xl" style="background-color: #F0F4F8;">
+                        💡
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2" style="color: #1B3A5C;">Få råd</h3>
+                    <p class="text-gray-600">Ernæring, helse, trening og pleie basert på rasens spesifikke behov.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Breed Grid Section -->
+    <div id="breeds" class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-8" style="color: #1B3A5C;">Utforsk hundekappraser</h2>
+
+            <!-- Search & Filter -->
+            <div class="mb-8">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Søk etter rasens navn..."
+                    class="w-full px-4 py-3 border-2 rounded-lg focus:outline-none transition"
+                    style="border-color: #E0E0E0; focus: border-color: #2E75B6;"
+                >
+            </div>
+
+            <!-- Breed Cards Grid -->
+            <div id="breedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards will be loaded here by JavaScript -->
+            </div>
+
+            <div id="noResults" class="text-center py-8 hidden">
+                <p class="text-gray-500 text-lg">Ingen raser funnet. Prøv et annet søk.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="py-16 px-4 bg-white">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4" style="color: #1B3A5C;">Få tips og nyheter</h2>
+            <p class="text-gray-600 mb-8">Abonnér på vår nyhetsbrev for tips om hundetrening, helse og stell.</p>
+            <form class="flex flex-col sm:flex-row gap-3">
+                <input
+                    type="email"
+                    placeholder="Din e-postadresse"
+                    required
+                    class="flex-1 px-4 py-3 border-2 rounded-lg focus:outline-none"
+                    style="border-color: #E0E0E0;"
+                >
+                <button
+                    type="submit"
+                    class="px-6 py-3 rounded-lg font-semibold text-white transition transform hover:scale-105"
+                    style="background-color: #E8364F;"
+                >
+                    Abonnér
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-bold mb-4">PAW</h3>
+                    <p class="text-gray-400 text-sm">Din komplette guide til hundetkrasis.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Navigasjon</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Hjem</a></li>
+                        <li><a href="quiz.html" class="hover:text-white transition">Quiz</a></li>
+                        <li><a href="#" class="hover:text-white transition">Om oss</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Juridisk</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privatlivserklæring</a></li>
+                        <li><a href="#" class="hover:text-white transition">Vilkår for bruk</a></li>
+                        <li><a href="#" class="hover:text-white transition">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Sosiale medier</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white transition">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 PAW - Hunderaseguide. Alle rettigheter forbeholdt.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        // Load breeds on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            loadBreeds();
+            initAuth();
+        });
+
+        async function loadBreeds() {
+            try {
+                const response = await fetch('data/breeds.json');
+                const data = await response.json();
+                displayBreeds(data.breeds);
+            } catch (error) {
+                console.error('Error loading breeds:', error);
+            }
+        }
+
+        function displayBreeds(breeds) {
+            const grid = document.getElementById('breedGrid');
+            grid.innerHTML = breeds.map(breed => `
+                <a href="breed.html?id=${breed.id}" class="group bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition transform hover:-translate-y-2">
+                    <div class="aspect-square flex items-center justify-center text-6xl" style="background-color: #F0F4F8;">
+                        ${breed.emoji}
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-1" style="color: #1B3A5C;">${breed.name}</h3>
+                        <p class="text-sm text-gray-600 mb-4">${breed.shortDescription}</p>
+
+                        <div class="space-y-2 mb-4">
+                            <div class="flex items-center text-sm text-gray-700">
+                                <span class="font-semibold mr-2">⚡ Energi:</span>
+                                <div class="flex gap-1">
+                                    ${[...Array(5)].map((_, i) => `
+                                        <span class="w-2 h-2 rounded-full ${i < breed.energyLevel ? 'bg-yellow-400' : 'bg-gray-300'}"></span>
+                                    `).join('')}
+                                </div>
+                            </div>
+                            <div class="flex items-center text-sm text-gray-700">
+                                <span class="font-semibold mr-2">❤️ Familie:</span>
+                                <div class="flex gap-1">
+                                    ${[...Array(5)].map((_, i) => `
+                                        <span class="w-2 h-2 rounded-full ${i < breed.familyFriendly ? 'bg-red-400' : 'bg-gray-300'}"></span>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2">
+                            ${breed.temperament.slice(0, 3).map(trait => `
+                                <span class="px-2 py-1 rounded text-xs font-medium text-white" style="background-color: #2E75B6;">
+                                    ${trait}
+                                </span>
+                            `).join('')}
+                        </div>
+                    </div>
+                </a>
+            `).join('');
+
+            // Add search functionality
+            document.getElementById('searchInput').addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                const cards = document.querySelectorAll('#breedGrid a');
+                let visibleCount = 0;
+
+                cards.forEach(card => {
+                    const name = card.querySelector('h3').textContent.toLowerCase();
+                    const matches = name.includes(searchTerm);
+                    card.style.display = matches ? '' : 'none';
+                    if (matches) visibleCount++;
+                });
+
+                document.getElementById('noResults').classList.toggle('hidden', visibleCount > 0);
+            });
+        }
+    </script>
+</body>
+</html>

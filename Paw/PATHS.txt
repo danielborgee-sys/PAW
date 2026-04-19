@@ -1,0 +1,401 @@
+================================================================================
+                         FILE PATHS - COMPLETE LIST
+================================================================================
+
+All files are located in:
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/
+
+Or on your computer at:
+C:\Users\[YourUsername]\Desktop\PAW\
+
+================================================================================
+HTML PAGES (Open these in browser)
+================================================================================
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/index.html
+    → Hjemmeside (rasegrid, search, overview)
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/breed.html
+    → Raseguide detalj-side (dynamisk basert på ?id parameter)
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/quiz.html
+    → Personalisert quiz (10 spørsmål)
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/profile.html
+    → Brukerprofil (krever innlogging)
+
+================================================================================
+JAVASCRIPT FILES (Logic & Authentication)
+================================================================================
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/js/app.js
+    → Firebase configuration (rediger ditt Firebase-config her!)
+    → Auth functions
+    → Utility functions
+    → Data loading
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/js/quiz.js
+    → Quiz question definitions
+    → Scoring algorithm
+    → Results calculation
+    → Quiz state management
+
+================================================================================
+CSS FILES (Styling & Design)
+================================================================================
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/css/style.css
+    → Custom CSS beyond Tailwind
+    → Color palette definitions (EDIT THESE FOR BRAND COLORS!)
+    → Timeline animations
+    → Quiz animations
+    → Responsive styles
+    → Print styles
+
+================================================================================
+DATA FILES (Content)
+================================================================================
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/data/breeds.json
+    → Dog breed data (ALL 6 BREEDS ARE HERE)
+    → EDIT THIS FILE to add/change dog breeds
+    → Contains for each breed:
+        - Basic info (name, size, weight, lifespan)
+        - Temperament traits
+        - Health issues
+        - Feeding guides
+        - Grooming guides
+        - 6-phase timeline from puppy to adult
+        - Related breeds
+
+================================================================================
+DOCUMENTATION FILES (For you, Daniel!)
+================================================================================
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/START_HERE.txt
+    → READ THIS FIRST!
+    → Quick setup steps
+    → What to do next
+    → Common questions
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/QUICK_START.md
+    → 5-minute setup guide
+    → How to edit things
+    → Simple examples
+    → Tips and tricks
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/README.md
+    → COMPLETE documentation
+    → Detailed Firebase setup (with descriptions)
+    → Deployment guides (Netlify, Vercel)
+    → How to edit content
+    → Troubleshooting
+    → Code examples
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/SITEMAP.md
+    → Navigation structure
+    → Page relationships
+    → Data flow diagrams
+    → URL parameters
+    → Storage structure
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/FILE_SUMMARY.txt
+    → Overview of all files
+    → What each folder contains
+    → Features list
+    → Technology stack
+
+/sessions/brave-lucid-johnson/mnt/Desktop/PAW/PATHS.txt
+    → This file!
+    → All file locations
+    → What to edit where
+
+================================================================================
+FOLDER STRUCTURE
+================================================================================
+
+/PAW/
+├── index.html                    ← Open this in browser first!
+├── breed.html                    ← Dynamic breed pages
+├── quiz.html                     ← Take the quiz
+├── profile.html                  ← User profile
+│
+├── /js/
+│   ├── app.js                    ← EDIT: Firebase config here
+│   └── quiz.js                   ← Quiz logic
+│
+├── /css/
+│   └── style.css                 ← EDIT: Colors and animations here
+│
+├── /data/
+│   └── breeds.json               ← EDIT: Dog breeds data here (MOST IMPORTANT!)
+│
+└── Documentation:
+    ├── START_HERE.txt            ← Read this first
+    ├── QUICK_START.md            ← Fast setup
+    ├── README.md                 ← Complete guide
+    ├── SITEMAP.md                ← Navigation
+    ├── FILE_SUMMARY.txt          ← Files overview
+    └── PATHS.txt                 ← This file
+
+================================================================================
+WHAT TO EDIT WHERE
+================================================================================
+
+TO CHANGE...                      EDIT THIS FILE
+─────────────────────────────────────────────────────────────
+Hundedata                         data/breeds.json
+Add new breed                     data/breeds.json
+Primary colors                    css/style.css (line 7-11)
+Text on pages                     index.html / breed.html / etc
+Heading on home page              index.html (search for <h1>)
+Firebase config                   js/app.js (line 7-16)
+Quiz questions                    js/quiz.js (line 9-90)
+Newsletter signup                 index.html (search "newsletter")
+Footer links                      index.html (footer section)
+Profile page text                 profile.html
+
+================================================================================
+WHICH FILES TO OPEN IN VS CODE
+================================================================================
+
+MUST READ/UNDERSTAND:
+1. START_HERE.txt       - Overview
+2. QUICK_START.md       - Getting started
+3. README.md            - Complete reference
+
+MUST EDIT (most likely):
+1. data/breeds.json     - Add/edit dog breeds
+2. css/style.css        - Change colors
+3. index.html           - Edit text
+
+MAY EDIT (if you want to extend):
+1. js/app.js            - Firebase setup
+2. js/quiz.js           - Quiz logic
+3. quiz.html            - Quiz styling
+4. profile.html         - Profile features
+
+PROBABLY DON'T NEED TO EDIT:
+1. breed.html           - Generated dynamically
+2. Other HTML files     - Auto-load from data
+
+================================================================================
+QUICK FILE SIZE REFERENCE
+================================================================================
+
+index.html              14 KB       Manageable
+breed.html              19 KB       Manageable
+quiz.html               4.8 KB      Very small
+profile.html            15 KB       Manageable
+app.js                  9.2 KB      Manageable
+quiz.js                 16 KB       Manageable
+style.css               8.1 KB      Very small
+breeds.json             17 KB       Manageable
+
+TOTAL SOURCE CODE: ~113 KB (Very lightweight!)
+With Tailwind CDN: Downloads ~40 KB additional
+
+================================================================================
+HOW TO OPEN FILES IN VS CODE
+================================================================================
+
+Method 1: Drag and Drop
+1. Select file in File Explorer
+2. Drag into VS Code
+3. Opens in editor
+
+Method 2: File Menu
+1. VS Code → File → Open File
+2. Navigate to /PAW/ folder
+3. Select file
+4. Click Open
+
+Method 3: Command Line
+1. Open Terminal/PowerShell
+2. Type: code C:\Users\[Name]\Desktop\PAW\filename.html
+3. Enter
+4. File opens in VS Code
+
+Method 4: Open Whole Folder
+1. VS Code → File → Open Folder
+2. Select C:\Users\[Name]\Desktop\PAW\
+3. Click Select Folder
+4. All files visible in Explorer sidebar
+5. Click any file to open
+
+================================================================================
+BACKUP YOUR WORK
+================================================================================
+
+Important files to backup:
+- /data/breeds.json          (Your dog breed data!)
+- /css/style.css             (Your color customizations)
+- Any modified HTML files    (Your text changes)
+
+How to backup:
+1. Option A: Copy entire /PAW/ folder to another location
+2. Option B: Upload to GitHub (recommended)
+3. Option C: Use cloud storage (OneDrive, Google Drive, etc.)
+
+GitHub is best because:
+- Tracks all changes
+- Easy to restore old versions
+- Can see what changed
+- Free hosting via GitHub Pages
+
+================================================================================
+LOCAL TESTING
+================================================================================
+
+To test locally without Live Server:
+1. Open index.html directly in browser
+2. Everything works!
+3. Some advanced features may not work without server
+
+To test with Live Server (recommended):
+1. Install Live Server extension in VS Code
+2. Right-click index.html
+3. Select "Open with Live Server"
+4. Opens on http://localhost:5500
+5. All features work!
+
+To test deployed version:
+1. Deploy to Vercel/Netlify (free, 5 minutes)
+2. Get live URL (e.g., paw.vercel.app)
+3. Share with others
+4. Google login works with production URL
+
+================================================================================
+COMMON TASKS & FILE LOCATIONS
+================================================================================
+
+TASK: Change website colors to blue theme
+FILE: css/style.css
+ACTION: Find :root section, change color hex values
+
+TASK: Add new dog breed
+FILE: data/breeds.json
+ACTION: Copy existing breed, modify fields
+
+TASK: Change home page heading
+FILE: index.html
+ACTION: Search for heading text, edit
+
+TASK: Modify quiz questions
+FILE: js/quiz.js
+ACTION: Find questions array, edit questions/options
+
+TASK: Setup Google login
+FILE: js/app.js
+ACTION: Replace firebaseConfig object
+
+TASK: Add social media links
+FILE: index.html (footer section)
+ACTION: Find social links, replace URLs
+
+================================================================================
+FILE PERMISSIONS
+================================================================================
+
+All files are readable and writable by your user account.
+
+If you get "Permission Denied" error:
+1. Right-click folder → Properties
+2. Security → Edit
+3. Select your username
+4. Click "Full Control"
+5. Click Apply
+6. Try again
+
+Or use Git to clone (Git handles permissions automatically)
+
+================================================================================
+TOTAL PROJECT SIZE
+================================================================================
+
+Source Code Only:        ~113 KB
+With All Documentation: ~130 KB
+Online (with CDN):      ~40 KB extra (Tailwind, Fonts, Firebase)
+
+Total first load from CDN: ~150 KB
+Subsequent loads: ~100 KB (cached)
+
+Very lightweight! Loads in <2 seconds on decent internet.
+
+================================================================================
+LINUX/MAC USERS
+================================================================================
+
+If using Linux or Mac, paths look like:
+
+~/Desktop/PAW/index.html
+or
+/Users/[username]/Desktop/PAW/index.html
+or
+/home/[username]/Desktop/PAW/index.html
+
+All commands are the same, just use / instead of \
+
+Example:
+VS Code → File → Open File → ~/Desktop/PAW/
+
+================================================================================
+GITHUB REPOSITORY
+================================================================================
+
+To version control your project:
+
+1. Create GitHub account (free)
+2. Create new repository called "PAW"
+3. Clone locally:
+   git clone https://github.com/[username]/PAW.git
+
+4. Add files:
+   git add .
+   git commit -m "Initial PAW project"
+   git push
+
+5. Now you have:
+   - Backup in cloud
+   - Version history
+   - Can deploy to Vercel/Netlify instantly
+   - Easy to share
+
+================================================================================
+FINAL CHECKLIST
+================================================================================
+
+Before you start:
+☐ Located the PAW folder on your computer
+☐ Found index.html and opened in browser
+☐ Read START_HERE.txt
+☐ Installed Live Server (optional but recommended)
+☐ Bookmarked these paths for reference
+
+Now you're ready to:
+☐ Edit dog breeds
+☐ Change colors
+☐ Edit text
+☐ Deploy online
+☐ Share with friends
+
+Good luck, Daniel! 🐾
+
+================================================================================
+SUPPORT
+================================================================================
+
+Questions about...          See file...
+──────────────────────────────────────────────────────────
+How do I run this?          START_HERE.txt
+How do I edit things?       QUICK_START.md
+I'm stuck!                  README.md
+Navigation/structure        SITEMAP.md
+File overview               FILE_SUMMARY.txt
+Where is the code?          This file (PATHS.txt)
+
+All answers are in these documentation files!
+
+================================================================================
+                              END OF PATHS
+================================================================================

@@ -1,0 +1,888 @@
+[
+  {
+    "id": "labrador-retriever",
+    "name": "Labrador Retriever",
+    "nameEn": "Labrador Retriever",
+    "emoji": "🦮",
+    "image": "",
+    "origin": "Newfoundland, Canada",
+    "group": "Retriever / Jakthund",
+    "size": { "height": "54-57 cm", "weight": "25-36 kg" },
+    "lifespan": "10-14 år",
+    "ratings": { "energy": 5, "familyFriendly": 5, "trainability": 5, "grooming": 2, "barking": 2 },
+    "traits": ["Leken", "Lojal", "Intelligent"],
+    "shortDescription": "Verdens mest populære familiehund med usedvanlig evne til å elske alle mennesker rundt seg.",
+    "funFacts": [
+      "Labradorens pels er vannavstøtende som en otters — de har et dobbelt pelslag som holder dem varme i iskaldt vann",
+      "De ble opprinnelig brukt av fiskere i Newfoundland til å dra inn fiskegarn og fange fisk som hoppet ut av båten",
+      "Labradorer kan lukte inntil 100.000 ganger bedre enn mennesker, og brukes som narkotika- og bombehunder",
+      "Den mest populære hunderasen i verden i over 30 år på rad",
+      "Labradorer har svømmehud mellom tærne som gjør dem til eksepsjonelle svømmere",
+      "Deres tannkoste er så myk at de kan bære et rått egg i munnen uten å knuse det"
+    ],
+    "personality": {
+      "description": "Labradoren er den ultimate familiehunden — uuttømmelig venlig, full av energi og naturlig intelligent. De elsker alle mennesker like mye, noe som gjør dem dårlige vaktehunder men perfekte terapihunder.",
+      "bestFor": ["Aktive familier", "Førstegangseiere", "Familier med barn", "Mennesker som liker utendørsaktiviteter"],
+      "notFor": ["Leilighet uten daglig mosjon", "De som vil ha en rolig sofahund", "De som er borte hele dagen"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse", "summary": "Gjør hjemmet klart", "details": "Kjøp: Valpefôr, matskåler, halsbånd, bånd, godbitboks, valpepute, transportbur, leker. Sikring: Fjern løse ledninger, sikre søppelbøtter, sett barnelås. Labradorer spiser ALT." },
+      { "period": "Uke 8-10", "weeks": "8-10", "icon": "🐾", "title": "Første uker hjemme", "summary": "Sosialisering og tilvenning", "details": "Etabler faste steder for mat, seng og do. Start navn-trening og enkelt sitt. Ta valpen ut hver 2. time. Ha alltid en tyggeleke tilgjengelig." },
+      { "period": "Uke 11-16", "weeks": "11-16", "icon": "⚡", "title": "Fryktperiode og grunntrening", "summary": "Viktig sosialiseringsvindu", "details": "Introduser andre hunder, barn, syklister, biler. Start husrenslighet seriøst. Labradorer er generelt rensllige fra 4-5 måneders alder." },
+      { "period": "Måned 4-6", "weeks": "16-24", "icon": "🎓", "title": "Grunntrening", "summary": "Sitt, bli, kom, gå pent", "details": "Korte treningsøkter (5-10 min) med godbiter. Lær: Sitt, Dekk, Bli, Kom, Gå pent i bånd, Slipp. Start apportering." },
+      { "period": "Måned 6-12", "weeks": "24-52", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Labrador-puberteten", "details": "Energinivået er på TOPP. Minimum 1-2 timer aktiv mosjon daglig. Svømming er perfekt. Øk trening, ikke kutt ned." },
+      { "period": "År 1-2", "weeks": "52-104", "icon": "⭐", "title": "Voksen trening", "summary": "Avanserte øvelser", "details": "Apportering i vann, sporing, agility-grunnlag. Mental stimulering er like viktig som fysisk. De trenger en jobb." },
+      { "period": "År 2+", "weeks": "104+", "icon": "🏆", "title": "Vedlikehold og aldring", "summary": "Helsesjekk og livskvalitet", "details": "Vektkontroll er KRITISK. Årlig helsesjekk. Fra 7 år: Halv-årlige sjekker. Juster mosjon og fôr etter aktivitetsnivå." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 150-250g",
+      "puppy3to6months": "3 måltider/dag, 250-350g",
+      "puppy6to12months": "2 måltider/dag, 300-400g",
+      "adult": "2 måltider/dag, 250-350g",
+      "senior": "2 måltider/dag, redusert mengde, senior-fôr fra ca. 7 år",
+      "allergies": ["Korn (noen individer)", "Kylling (vanlig allergen)", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Hofteleddsdysplasi", "prevalence": "Vanlig", "description": "Arvelig tilstand. Velg oppdrettere som HD-røntgen avlsdyr." },
+      { "condition": "Albueleddsdysplasi", "prevalence": "Vanlig", "description": "Kan gi halthet. Tidlig diagnose er viktig." },
+      { "condition": "Overvekt", "prevalence": "Svært vanlig", "description": "POMC-genmutasjon gjør dem alltid sultne. Streng porsjonskontroll." },
+      { "condition": "Ørebetennelse", "prevalence": "Vanlig", "description": "Hengeører holder fukt inne. Sjekk og rengjør ørene ukentlig." },
+      { "condition": "PRA (progressiv retinal atrofi)", "prevalence": "Moderat", "description": "Arvelig øyesykdom. DNA-test tilgjengelig." }
+    ],
+    "grooming": {
+      "shedding": "Mye — dobbelt pelslag, feller hele året",
+      "brushing": "2-3 ganger per uke, daglig i fellingsperioder",
+      "bathing": "Hver 4-6 uke eller ved behov",
+      "nails": "Klipp hver 2-3 uke",
+      "teeth": "Børst 2-3 ganger per uke"
+    }
+  },
+  {
+    "id": "golden-retriever",
+    "name": "Golden Retriever",
+    "nameEn": "Golden Retriever",
+    "emoji": "🐕‍🦺",
+    "image": "",
+    "origin": "Skottland",
+    "group": "Retriever / Jakthund",
+    "size": { "height": "51-61 cm", "weight": "25-36 kg" },
+    "lifespan": "10-12 år",
+    "ratings": { "energy": 5, "familyFriendly": 5, "trainability": 5, "grooming": 4, "barking": 2 },
+    "traits": ["Intelligent", "Tro", "Vennlig"],
+    "shortDescription": "Skattjegeren som ble familiens favoritt — elegant, klok og hengivenhet personifisert.",
+    "funFacts": [
+      "Golden Retrievers ble avlet fra en russisk sirkus-hundestamme som en skotsk hertugen kjøpte på 1800-tallet",
+      "De har en naturlig 'soft mouth' — de kan bære et rått egg eller en fugl uten å skade den",
+      "Golden Retrievers produserer mer oppkast av kjærlighet enn noen annen rase når de er glade",
+      "De er blant de smarteste hundene — de trenger bare 5 repetisjoner for å lære en ny kommando",
+      "Deres gull-farget pels skyldes en spesifikk genmutasjon som også gjør dem mer mottakelige for visse krefttyper",
+      "Golden Retrievers blir brukt som guide-, terapihunder og redningshunder oftere enn de fleste andre raser"
+    ],
+    "personality": {
+      "description": "Golden Retrievers er de ultimate kampanjører for andres lykke. De er dyktigere på å lese menneskeemosjonene enn mange mennesker, og har en naturlig trang til å trøste og pleie.",
+      "bestFor": ["Familier med barn", "Førstegangseiere", "Mennesker som søker emosjonell støtte", "Aktive mennesker"],
+      "notFor": ["Mennesker som liker privatliv fra hunden sin", "De som ikke liker gullhår på alt", "Stillesittende livsstil"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av hjemmet", "summary": "Golden Retrievers trenger plass", "details": "Kjøp: Stor hundepute, matskåler, halsbånd, bånd, borste, Kong-leker. Hage-sikring: 1,8 meter høyt gjerde minst. Forbered deg på daglig grunning." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Introduksjon og binding", "summary": "Etabler tillit og rutiner", "details": "Golden Retrievers binder seg umiddelbart. La valpen utforske langsomt. Navn-trening ved bruk av deres fokus på ditt ansikt. Starter husrenlighetstutiner." },
+      { "period": "Uke 13-16", "weeks": "13-16", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for verden", "details": "Introduser: Andre hunder, barn, eldre mennesker, kjeder, sykler, lyder. Golden Retrievers er naturlig sosiale og nysgjerrige." },
+      { "period": "Måned 4-7", "weeks": "16-30", "icon": "🎓", "title": "Grunnleggende lydighet", "summary": "Kjærlighet motiverer dem", "details": "Golden Retrievers vil gjøre hva som helst for ditt godkjenning. Trening: Sitt, Komme, Bli, Gå pent. Verbalt bevis fungerer bedre enn godbiter." },
+      { "period": "Måned 7-12", "weeks": "30-52", "icon": "🔥", "title": "Ungdomsfasen og apportering", "summary": "Mer energi og fokus", "details": "Intensivér apportering-trening. De trenger daglig 60-90 minutter strukturert aktivitet. Land og vann-apportering." },
+      { "period": "År 1-3", "weeks": "52-156", "icon": "⭐", "title": "Voksentrening og spesialisering", "summary": "Fra familiedyr til profesjonell kamerat", "details": "Agility, jakttrening, terapihund-sertifisering. Mange egner seg for guide-hund eller redningshund-arbeid." },
+      { "period": "År 3+", "weeks": "156+", "icon": "🏆", "title": "Vedlikehold av kondisjon", "summary": "Langlevde og stabile", "details": "Kreft er dessverre vanlig (25-30% av rasen). Årlig helsesjekk obligatorisk. Fra 7 år: Halvårlige sjekker." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 200-300g",
+      "puppy3to6months": "3 måltider/dag, 350-450g",
+      "puppy6to12months": "2 måltider/dag, 400-500g",
+      "adult": "2 måltider/dag, 300-400g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7",
+      "allergies": ["Hvete", "Mais", "Kylling (hos noen)", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Kreft", "prevalence": "Svært vanlig", "description": "25-30% av rasen. Hemangiosarkom og lymfosarkom vanligst." },
+      { "condition": "Hofteleddsdysplasi", "prevalence": "Vanlig", "description": "Velg oppdrettere med HD-røntgen av foreldre." },
+      { "condition": "Hjertesykdom", "prevalence": "Moderat", "description": "Dilatert kardiomyopati kan oppstå. Høre til hjerte årlig fra år 6." },
+      { "condition": "PRA", "prevalence": "Moderat", "description": "DNA-test tilgjengelig for valper." },
+      { "condition": "Bloat", "prevalence": "Moderat", "description": "Livstruende. To måltider daglig, ikke motion rett etter spising." }
+    ],
+    "grooming": {
+      "shedding": "Ekstrem — ikke en rase for det rene hjemmet",
+      "brushing": "3-4 ganger per uke, daglig i fellingssesongen",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 2-3 uke",
+      "teeth": "3-4 ganger per uke minst"
+    }
+  },
+  {
+    "id": "german-shepherd",
+    "name": "Schæferhund",
+    "nameEn": "German Shepherd",
+    "emoji": "🐕‍💼",
+    "image": "",
+    "origin": "Tyskland",
+    "group": "Arbeidshund / Herder",
+    "size": { "height": "55-65 cm", "weight": "22-40 kg" },
+    "lifespan": "9-13 år",
+    "ratings": { "energy": 4, "familyFriendly": 4, "trainability": 5, "grooming": 3, "barking": 4 },
+    "traits": ["Intelligent", "Lojal", "Sikkerhet-fokusert"],
+    "shortDescription": "Den intelligente vaktehunden som krever ansvar og respekt — ikke en sofahund, men din dedikerte partner.",
+    "funFacts": [
+      "Schæferhunder ble utviklet på 1800-tallet av en tysk kaptein som ønsket den perfekte herding-hunden",
+      "De er den nest mest intelligente hunderasen etter Border Collie",
+      "Schæferhunder brukes mer som politihund, militærhund og beskyttelsesgjenstand enn noen annen rase",
+      "De har et naturlig instinkt for å 'herde' — de vil prøve å nip barn i hælene",
+      "En veltrent Schæferhund kan oppfatte og reagere på en trussel millisekunder før mennesker merker noe",
+      "De kan bli deprimert og destruktive uten en jobb eller formål"
+    ],
+    "personality": {
+      "description": "Schæferhunden er en klassisk intelligent arbeider — lojal, alarmerende og alltid mentalt på jobb. De er ikke aggressiv av natur, men beskyttende. De trenger en menneske de kan stole på og en jobb de kan gjøre riktig.",
+      "bestFor": ["Erfarne hundeeiere", "Mennesker med tid til trening", "Familier som kan gi dem en jobb", "Mennesker som liker disiplin"],
+      "notFor": ["Førstegangseiere uten veiledning", "Mennesker som forventer vennlig familiehund uten jobb", "Stillesitatende liv", "Mennesker uten tid til daglig trening"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Å forberede seg på en arbeider", "summary": "Schæferhunde er ikke normale familihunder", "details": "Kjøp: Matskåler, halsbånd, bånd, Kong-leker, slicker-brush. Hage: 1,8+ meter gjerde. Forbered mentale planer — denne hunden trenger daglig mental og fysisk stimulering." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker — etabler ledelse", "summary": "Schæferhunder respekterer klare ledere", "details": "Etabler rutiner og grenser straks. Navn-trening, sitt, plass. Vær konsekvent. Ingen forvirring. Etabler at du er leder." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsvinduet", "summary": "Denne perioden former deres voksen personlighet", "details": "Introduser: Venner, familie, fremmede, barn, hundeparker, kjøpesenter, lyder. De lærer raskt hvem som er deres menneske." },
+      { "period": "Måned 5-9", "weeks": "20-40", "icon": "🎓", "title": "Avansert grunntrening", "summary": "Introduser strukturert jobb", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i hæl, Slipp. Introduser: Hending-mening, apportering, bevakingstrening." },
+      { "period": "Måned 9-15", "weeks": "40-65", "icon": "🔥", "title": "Ungdomsfasen — kanalisér kraften", "summary": "Puberteten med en intelligent guard dog", "details": "Øk trening, ikke kutt ned. Introduser: Agility, obedience-nivåer, sporing, nosework. 90-120 minutter daglig minimum." },
+      { "period": "År 1-3", "weeks": "52-156", "icon": "⭐", "title": "Voksendom — fra ungdom til arbeider", "summary": "Den modne Schæferhund blomstrer med ansvar", "details": "Mental fokus skarpner, fysisk kondisjon når sitt beste. Parate for avansert arbeid: Søk og redning, obedience-konkurranse, herding." },
+      { "period": "År 3+", "weeks": "156+", "icon": "🏆", "title": "Vedlikehold av arbeid og helse", "summary": "En pensjonert Schæferhund er et mysterium", "details": "Reduser intensiteten, men ikke stopp jobben helt. Fra år 7: Halvårlige veterinærsjekker. Hold vekten stabil." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 200-280g",
+      "puppy3to6months": "3 måltider/dag, 350-450g",
+      "puppy6to12months": "2 måltider/dag, 450-600g",
+      "adult": "2 måltider/dag, 400-550g",
+      "senior": "2 måltider/dag, redusert mengde fra år 8-9",
+      "allergies": ["Hvete (vanlig)", "Mais", "Kylling (noen individer)", "Melk"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Hofteleddsdysplasi", "prevalence": "Vanlig", "description": "Valg av oppdrettere med HD-røntgen er KRITISK." },
+      { "condition": "Albueleddsdysplasi", "prevalence": "Moderat", "description": "Kan dukke opp tidlig hos hurtigvoksende valper." },
+      { "condition": "Degenerativ myelopati (DM)", "prevalence": "Moderat", "description": "Ryggradsykdom som oppstår 8-14 år. DNA-test tilgjengelig." },
+      { "condition": "Bloat", "prevalence": "Moderat", "description": "Livstruende — to måltider daglig, ingen hard trening 1-2 timer etter spising." },
+      { "condition": "Eksokrin pankreasinsuffisiens (EPI)", "prevalence": "Moderat", "description": "Behandles med enzymtilskudd i mat." }
+    ],
+    "grooming": {
+      "shedding": "Mye — spesielt i vår og høst",
+      "brushing": "2-3 ganger per uke, daglig i fellingsperioder",
+      "bathing": "Hver 4-8 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "french-bulldog",
+    "name": "Fransk Bulldog",
+    "nameEn": "French Bulldog",
+    "emoji": "🐢",
+    "image": "",
+    "origin": "Frankrike",
+    "group": "Liten hund / Selskap",
+    "size": { "height": "30-33 cm", "weight": "8-14 kg" },
+    "lifespan": "10-12 år",
+    "ratings": { "energy": 2, "familyFriendly": 4, "trainability": 2, "grooming": 2, "barking": 2 },
+    "traits": ["Egensindig", "Spøkefull", "Morsom"],
+    "shortDescription": "Den lille, egoistiske knøttfoten som tror den er en stor hund.",
+    "funFacts": [
+      "Franske bulldogs er faktisk britiske i opprinnelse — de ble oppkalt efter Frankrike fordi de ble populære blant franske arbeidere",
+      "De er fysisk ute av stand til å dukke seg eller svømme raskt",
+      "Franske bulldogs 'snorkler' når de sover på grunn av sin anatomi",
+      "De ble en trendy sosialmedierase, noe som har ført til massiv overpris og uforsvarlig avl",
+      "Nesten 100% av rasen blir født via keisersnitt",
+      "De er ikke gode med andre hunder fra instinkt alene — selvsentrerte små konger"
+    ],
+    "personality": {
+      "description": "Franske bulldogs er små typer med store personligheter. De er selvsikre, egenrådige og ganske likegyldige til hva du mener. De elsker oppmerksomhet, men bare når det passer dem.",
+      "bestFor": ["Mennesker i leiligheter", "Folk som liker en ukonvensjonell hund", "Mennesker som ikke tar ting for alvorlig", "De som liker små, egenrådige skapninger"],
+      "notFor": ["Mennesker som forventer en lydnadsrobott", "Varmt klima", "Mennesker som insisterer på frihund-oppbygning", "Mennesker som er utålmodige med medisinske behov"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av minimumleilighet", "summary": "Franske bulldogs trenger lite plass", "details": "Kjøp: Liten hundepute, matskåler, halsbånd, bånd, Kong XS-leker, vaskbar pute. Forbered deg på hyppige badevann og farte." },
+      { "period": "Uke 8-10", "weeks": "8-10", "icon": "🐾", "title": "Første uker — han/hun er sjefen", "summary": "Franske bulldogs lærer av nysgjærighet", "details": "Etabler plass hvor hunden kan føle seg sikker. Navn-trening: Det virker kanskje ikke. Potty-trening: De er ikke interessert i å please deg. Belønning må være på punkt." },
+      { "period": "Uke 11-16", "weeks": "11-16", "icon": "⚡", "title": "Sosialisering av en lille egoist", "summary": "Franske bulldogs har ikke mye angst", "details": "De er bare likegyldige eller nysgjerrige. Introduser: Andre hunder, mennesker, lyder, ulike steder. De kan bli territoriale som valper." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av den villige uvilligheten", "summary": "Godibiter fungerer, ren tegn ikke", "details": "Trening: Sitt, Kom, Påbygging, Slipp. Korte økter på 5 minutter. De mister fokus lett. 20-30 minutters lek daglig er totalt." },
+      { "period": "Måned 8-12", "weeks": "32-52", "icon": "🔥", "title": "Ungdomsfasen av småkryp-arroganse", "summary": "Den teenalder hvor de blir større og mer egenrådige", "details": "De vil teste grenser, hoppe på folk, tygge på leker. De kan bli aggressiv over ressurser eller territorium. Handle raskt." },
+      { "period": "År 1-3", "weeks": "52-156", "icon": "⭐", "title": "Voksendom — fin hvis du liker egenrådighet", "summary": "Ved 2-3 år er de seg selv", "details": "Liten, egenråddig, kjærlig bare når det passer dem. Daglig 20-30 minutters lek, helst i kjøl. Snorking og roting er permanente." },
+      { "period": "År 3+", "weeks": "156+", "icon": "🏆", "title": "Aldring av en tilliten kjærlighet", "summary": "Franske bulldogs blir mer kranglete", "details": "Fra år 5-6 begynner helseproblemer. Leddproblemer, ryggsproblemer, pustemangel. Enkle aktiviteter blir mer verdifull." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "3-4 måltider/dag, 75-100g",
+      "puppy3to6months": "3 måltider/dag, 100-125g",
+      "puppy6to12months": "2 måltider/dag, 125-150g",
+      "adult": "2 måltider/dag, 100-150g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7",
+      "allergies": ["Hvete (svært vanlig)", "Mais", "Soya", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Respiratorisk distress", "prevalence": "Svært vanlig", "description": "Flatnesed-syndrom. Varme er dødelig." },
+      { "condition": "Ryggproblemer (IVDD)", "prevalence": "Vanlig", "description": "Kort ryggrad er tilbøyelig til degenerasjon." },
+      { "condition": "Ørebetennelse", "prevalence": "Vanlig", "description": "Små ører samler fukt. Rengjør ørene ukentlig." },
+      { "condition": "Hudallergi", "prevalence": "Vanlig", "description": "Gjerne hete og allergiske til fôr." },
+      { "condition": "Bekkenfraktur og hofteleddsdysplasi", "prevalence": "Moderat", "description": "Sjekk oppdrettere for helseundersøkelser." }
+    ],
+    "grooming": {
+      "shedding": "Liten til moderat",
+      "brushing": "1-2 ganger per uke",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 3-4 uke",
+      "teeth": "2-3 ganger per uke"
+    }
+  },
+  {
+    "id": "cavalier-king-charles-spaniel",
+    "name": "Cavalier King Charles Spaniel",
+    "nameEn": "Cavalier King Charles Spaniel",
+    "emoji": "👑",
+    "image": "",
+    "origin": "Storbritannia",
+    "group": "Selskap / Toy",
+    "size": { "height": "30-35 cm", "weight": "5-8 kg" },
+    "lifespan": "9-14 år",
+    "ratings": { "energy": 3, "familyFriendly": 5, "trainability": 3, "grooming": 3, "barking": 2 },
+    "traits": ["Kjærlig", "Mild", "Tilpasningsdyktig"],
+    "shortDescription": "Løvetens av små hunder — myk, kjærlig og uten et aggressivt bein i kroppen.",
+    "funFacts": [
+      "Cavaliers er oppkalt etter Kong Karl II av England som aldri ble sett uten disse hundene ved siden av seg",
+      "De er et relativt nytt avrettningstrekk — opprettet på 1940-tallet",
+      "Cavaliers har et hjerte som er proportionalt mindre enn det burde være",
+      "De er blant de minst territoriale og minst aggressive hundene",
+      "Cavalier-ansiktets ødemetri gjør at de har svakere øyelokk og kan utvikle kronisk tørre øyne",
+      "De ble avlet for å være et kongeligt selskap og har bevart det"
+    ],
+    "personality": {
+      "description": "Cavalier King Charles Spaniels er kjempen av små hunder. De er glead, kjærlig, og har ikke en ondskapsfullt tanke i hodet. De trives på fanget ditt eller ved siden av deg.",
+      "bestFor": ["Familier med barn", "Eldre mennesker", "Mennesker som liker en mild, venlig kamerat", "De som deler sitt hjem fridig"],
+      "notFor": ["Mennesker som ønsker en vaktehund", "Mennesker som ikke har tid til regelmessig grooming", "De som ikke liker hudskudd av kjærlighet"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av et kjærlig hjem", "summary": "Cavaliers trenger kjærlighet og sosialisering", "details": "Kjøp: Liten myk hundepute, matskåler, bånd, Kong XS-leker, slicker-brush, hundeshampoo. Forbered et dog-inklusivt hjem." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Introduksjon til sitt nye mennesker-land", "summary": "Valpen lærer at mennesker er hans hele verden", "details": "Cavalier-valper er naturlig trege og kjærlige. La valpen utforske langsomt. Navn-trening, enkelt sitt. De lærer av kjærlighet." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Barn, mennesker, andre dyr — de elsker alle", "details": "De har naturlig enkelheter — de vil ikke mistro mennesker eller dyr. Introduser: Mennesker av alle aldre, barn, andre hunder, katter." },
+      { "period": "Måned 5-10", "weeks": "20-40", "icon": "🎓", "title": "Grunntrening", "summary": "Enkelt og kjærligheitsbasert", "details": "Cavaliers lærer fordi de ønsker å please deg. Trening: Sitt, Dekk, Kom, Gå pent i bånd. Korte økter på 5-10 minutter." },
+      { "period": "Måned 10-18", "weeks": "40-72", "icon": "🔥", "title": "Ungdomsfasen — leker og energi", "summary": "De blir litt mer lekendes", "details": "De blir mer aktiv og interessert i lek. De vil farte rundt og jage baller. 30-45 minutter daglig lek eller spaserturer." },
+      { "period": "År 1-4", "weeks": "52-208", "icon": "⭐", "title": "Voksendom — det kjærlige selskapet", "summary": "Dette er når Cavalieren virkelig blomstrer", "details": "Lugn, kjærlig, og helt fokusert på mennesket. Perfekte familiehunder. De blir gjerne deprimert hvis de blir forlatt alene ofte." },
+      { "period": "År 4+", "weeks": "208+", "icon": "🏆", "title": "Aldring av en velsignet kamerat", "summary": "De blir mindre aktiv men enda mer gjenstand", "details": "Fra år 5-6 begynner hjertesykdom. Årlig veterinærsjekk fra år 5. Et fanget er deres paradise." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "3-4 måltider/dag, 50-75g",
+      "puppy3to6months": "3 måltider/dag, 75-100g",
+      "puppy6to12months": "2 måltider/dag, 100-125g",
+      "adult": "2 måltider/dag, 100-150g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7",
+      "allergies": ["Mais (vanlig)", "Hvete", "Kylling", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Mitral valve disease", "prevalence": "Svært vanlig", "description": "50% av rasen ved 10 år. Årlig eller halvårlig hjertekontroll fra år 5." },
+      { "condition": "Kronisk tørre øyne (KCS)", "prevalence": "Vanlig", "description": "Kunstig tår daglig kan være nødvendig." },
+      { "condition": "Ørebetennelse", "prevalence": "Moderat", "description": "Hengeører samler fukt. Rengjør ørene ukentlig." },
+      { "condition": "Syringomyelus", "prevalence": "Moderat", "description": "Væske i spinalen kanal. Genetisk screening tilgjengelig." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." }
+    ],
+    "grooming": {
+      "shedding": "Moderat til mye",
+      "brushing": "3-4 ganger per uke for å forhindre matting",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 2-3 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "border-collie",
+    "name": "Border Collie",
+    "nameEn": "Border Collie",
+    "emoji": "🧠",
+    "image": "",
+    "origin": "Skottland/England",
+    "group": "Herder / Arbeidshund",
+    "size": { "height": "46-56 cm", "weight": "12-20 kg" },
+    "lifespan": "12-15 år",
+    "ratings": { "energy": 5, "familyFriendly": 3, "trainability": 5, "grooming": 3, "barking": 3 },
+    "traits": ["Hyperintelligent", "Fokusert", "Obsessiv"],
+    "shortDescription": "Hundens svar på en PhD-student — skarpsinnig til det nivået at depresjon oppstår uten stimulering.",
+    "funFacts": [
+      "Border Collies er ofte rangert som den smarteste hunderasen, og kan lære nye ord på 5 repetisjoner",
+      "De er en av de vanskeligste rasene å eie fordi deres intelligens kombinert med drivende arbeidsetikk skaper destruktiv atferd uten stimulering",
+      "En Border Collie kan arbeide hele dagen i varme eller kaldt klima uten å bli veldig trøtt",
+      "De har en såkalt 'herding eye' — et intenst fikseringsøkk som de bruker når de driver dyr",
+      "Border Collies forlater sjelden sitt menneske eller sitt jobb — lojaliteten deres er absolutt",
+      "De lærer kommandoer fra observasjon alene"
+    ],
+    "personality": {
+      "description": "Border Collies er den mest intelligent hunderasen — men denne intelligensen kom med intensitet, fokus og en grunnleggende trang til å jobbe. De er ikke for tilfeldige dyr-eiere. De trenger en jobb eller blir selvmedisinerte gjennom destruktiv atferd.",
+      "bestFor": ["Erfarne hundeeiere med tid og evner", "Mennesker som kan gi dem en jobb eller sport", "Mennesker som liker intelligente, fokuserte kamerat", "Folk som har stor plass"],
+      "notFor": ["Førstegangseiere", "Mennesker i leiligheter uten jobb", "Mennesker som forventer en chill kamerat", "De som ikke har tid til daglig intens trening"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av et intellektuelt hjemsted", "summary": "Border Collies trenger stimulering og formål", "details": "Kjøp: Solid bondepladsr, matskåler, halsbånd, bånd, Kong-leker, slicker-brush, apporteringsleker, sniffematt. Hage: 1,8+ meter gjerde." },
+      { "period": "Uke 8-14", "weeks": "8-14", "icon": "🐾", "title": "Første uker — møte med superkraften", "summary": "Border Collie valper observerer og lærer konstant", "details": "De ser hvem du er, hva du gjør, og hukommelsen deres er vildt. Navn-trening, sitt, plass-trening. De er allerede fiks på herding-oppførsel." },
+      { "period": "Uke 15-20", "weeks": "15-20", "icon": "⚡", "title": "Sosialiseringsvinduet", "summary": "Lære hvem verden ikke-hunder som du", "details": "Border Collies kommer fra herding-linje og er naturlig fokusert på arbeid. Introduser: Mennesker, andre hunder, katter, møbler, biler, lyder." },
+      { "period": "Måned 5-12", "weeks": "20-52", "icon": "🎓", "title": "Grunntrening", "summary": "Du må strukturere deres uunnvikelige intelligens", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i hæl, Slipp. Introduser en jobb eller sport nå — agility, sheepdog trening, frisbee, sporing." },
+      { "period": "Måned 12-18", "weeks": "52-78", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Et rasende hjerne", "details": "Border Collie-ungdommer kan bli obsessive. De kan utvikle obsessive atferd: Jage lys, shadow-biting, overdreven herding. Øk intensiteten av trening." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom", "summary": "Om du har gjort jobben, nå blomstrer den", "details": "Voksen Border Collie med formål: En fantastisk partner. De fortsetter å lære hele livet. Hvis du ikke har gitt dem jobben siden de var små, blir de problematisk." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en arbeidshest", "summary": "De slutter ikke å jobbe, de blir bare langsommere", "details": "Border Collies jobber ofte helt til de er 12-14 år gammel. Mental stimulering blir viktigere når de blir eldre." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 150-200g",
+      "puppy3to6months": "3 måltider/dag, 250-350g",
+      "puppy6to12months": "2 måltider/dag, 300-400g",
+      "adult": "2 måltider/dag, 250-350g",
+      "senior": "2 måltider/dag, redusert mengde fra år 8-9",
+      "allergies": ["Hvete", "Mais", "Kylling", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Collie Eye Anomaly (CEA)", "prevalence": "Moderat", "description": "Arvelig øyesykdom. DNA-test tilgjengelig." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen av foreldre." },
+      { "condition": "Progressive Retinal Atrophy (PRA)", "prevalence": "Moderat", "description": "Arvelig blindhet. DNA-test tilgjengelig." },
+      { "condition": "Epilepsi", "prevalence": "Moderat", "description": "Kan oppstå ved 2-5 år. Behandles med medisin." },
+      { "condition": "Overvekt (fra mangel på mosjon)", "prevalence": "Vanlig i underaktive Border Collies", "description": "Ikke rasen feil, men eierens feil." }
+    ],
+    "grooming": {
+      "shedding": "Moderat til mye — dobbelt pelslag",
+      "brushing": "2-3 ganger per uke, daglig i fellingsperioder",
+      "bathing": "Hver 4-8 uke",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "siberian-husky",
+    "name": "Siberian Husky",
+    "nameEn": "Siberian Husky",
+    "emoji": "❄️",
+    "image": "",
+    "origin": "Sibir, Russland",
+    "group": "Arbeidshund / Sleddehund",
+    "size": { "height": "51-60 cm", "weight": "16-27 kg" },
+    "lifespan": "12-14 år",
+    "ratings": { "energy": 5, "familyFriendly": 4, "trainability": 2, "grooming": 4, "barking": 4 },
+    "traits": ["Uavhengig", "Pakk-orientert", "Unnslipper"],
+    "shortDescription": "Den vakre men kompromissløse arktiske arbeideren som ikke bryr seg om dine planer.",
+    "funFacts": [
+      "Siberian Huskies ble avlet for å trekke sleder i arktiske forhold, og kan opprettholde konstant hastighet hele dagen",
+      "De har dobbelt pelslag som regulerer temperaturen deres — de kan sove i snøstorm uten ly",
+      "Huskies er kjente for å være 'escape artists' — de kan hoppe 1,8 meter høye gjerde og grave seg ut",
+      "De var populære som modellerfor norske folk som valgte å bruke dem for transport i stedet for hester",
+      "Huskies er pakk-orienterte — de har starkt instinkt til sosialisering og kan bli deprimert uten andre hunder",
+      "De har veldig lav drivsengde for lydighet og kan besluttsamma ganske enkelt ignorere kommandoer"
+    ],
+    "personality": {
+      "description": "Siberian Huskies er vakre, energisk, og uavhengig. De er designet for å jobbe i pakker og trekke sleder, ikke for å være lydige familiehunder. De er ikke dårlige — de er bare ikke interessert i å gjøre det du ønsker.",
+      "bestFor": ["Erfarne hundeeiere i kaldt klima", "Mennesker som kan gi dem intense daglige aktiviteter", "Mennesker med store, sikre områder", "Folk som liker krigen"],
+      "notFor": ["Førstegangseiere", "Varmt klima", "Mennesker som forventer lydighet", "De som er borte hele dagen"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en motvillig straks", "summary": "Huskies er fluemdige — sikring er kritisk", "details": "Kjøp: Matskåler, halsbånd, bånd, Kong-leker, undercoat rake, slicker-brush. Hage: 1,8+ meter gjerde, begravd 30 cm dypt." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker av en uavhengig sjel", "summary": "Huskies binder seg til mennesker, men ikke på en obedience-måte", "details": "Husky-valper er små ulver — leken, uavhengig. Etabler sikkert område. Navn-trening, sitt. Ha alltid en tyggeleke tilgjengelig." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Introduser alle slags mennesker og hunder", "details": "Huskies er naturlig pakk-orienterte og trives med andre hunder. De kan bli aggressiv over ressurser. Håndter denne atferden nå." },
+      { "period": "Måned 5-10", "weeks": "20-40", "icon": "🎓", "title": "Grunntrening av en uvillig student", "summary": "Husky-trening er øvelse i tålmodighet", "details": "Huskies lærer raskt men velger sjelden å adlyde. Trening: Sitt, Dekk, Kom, Gå i bånd, Slipp. Positiv forsterking fungerer best." },
+      { "period": "Måned 10-18", "weeks": "40-72", "icon": "🔥", "title": "Ungdomsfasen av desperat energi", "summary": "De blir større, sterkere og veldig frustrert", "details": "De trenger DAGLIG intens aktivitet: 90-120 minutter løping, sleddekjøring. En undermotivert Husky blir en destruktiv Husky." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom", "summary": "Den stabile unnslipper", "details": "De slutter ikke å forsøke å rømme. Vakre, energisk, og villig til å oppgive alt for frihet. Ledighet er deres dødsfiendie." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en frihetselskende ånd", "summary": "De blir langsommere men ikke dommere", "details": "Huskies jobber ofte helt til de er 12-14 år gamle. Daglig 60-90 minutter aktivitet. Sikring gjenstår kritisk hele livet." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 200-280g",
+      "puppy3to6months": "3 måltider/dag, 350-450g",
+      "puppy6to12months": "2 måltider/dag, 450-600g",
+      "adult": "2 måltider/dag, 400-550g",
+      "senior": "2 måltider/dag, redusert mengde fra år 8-9",
+      "allergies": ["Hvete", "Mais", "Kylling", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Øyeproblemer", "prevalence": "Vanlig", "description": "Progressiv retinal atrofi (PRA) og juvenile katarakt. DNA-test tilgjengelig." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "Thrombopathy", "prevalence": "Moderat", "description": "Blødningsforstyrrelser. Blodprøver kan avdekke." },
+      { "condition": "Degenerativ myelopati (DM)", "prevalence": "Moderat", "description": "Ryggradsykdom. DNA-test tilgjengelig." },
+      { "condition": "Hypothyroidism", "prevalence": "Moderat", "description": "Skjoldbruskkirtelproblemer. Behandles enkelt." }
+    ],
+    "grooming": {
+      "shedding": "Ekstrem — spesielt under 'blow coat' to ganger årlig",
+      "brushing": "3-4 ganger per uke, daglig i fellingssesongen",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "beagle",
+    "name": "Beagle",
+    "nameEn": "Beagle",
+    "emoji": "👃",
+    "image": "",
+    "origin": "Storbritannia",
+    "group": "Scent Hound / Jagthund",
+    "size": { "height": "33-41 cm", "weight": "8-15 kg" },
+    "lifespan": "12-15 år",
+    "ratings": { "energy": 4, "familyFriendly": 5, "trainability": 2, "grooming": 1, "barking": 4 },
+    "traits": ["Egensindig", "Sniffende", "Merry"],
+    "shortDescription": "Den lille spøkefulle hunten som kun bryr seg om lukter og ikke lytter til deg.",
+    "funFacts": [
+      "Beagles ble avlet for å jakte på kaniner og harer ved å jobbe i pakker og følge lukter",
+      "De har nesten 220 millioner luktreseptorer — flere enn nesten alle andre hunderaser",
+      "Beagles er berømt for å være 'nesen med fire bein' — de er så fokusert på lukter at de rett og slett glemmer at du eksisterer",
+      "De byr med en karakteristisk 'bay' — ikke blaffing, men en drøy, høy hoeling",
+      "Beagles ble historisk brukt som 'glover hund' — små nok til å løpe langs siden av en hest",
+      "De var populære i kongeligheten — Elisabeth I hadde en pakke med miniatyreBeagles"
+    ],
+    "personality": {
+      "description": "Beagles er små, muntre jegere designet for å jobbe uavhengig. De er kjærlige med mennesker og andre hunder men absolutt ikke interessert i lydighet hvis det konkurrerer med en god lukt.",
+      "bestFor": ["Familier med barn", "Folk som har humor omkring egenrådighet", "Mennesker med sikre områder", "De som liker små, energiske hundar"],
+      "notFor": ["Mennesker som forventer lydighet", "De som vil slippe hunden fri", "Appartement-beboere som liker stillhet", "Folk som ikke deler interesse for mat"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en sniffende husbond", "summary": "Beagles trenger sikring og mental stimulering", "details": "Kjøp: Hundepute, matskåler, halsbånd, bånd, Kong-leker, utdragingeleker. Hage: 1,5+ meter gjerde. Forbered: En sniffematt-strategi." },
+      { "period": "Uke 8-10", "weeks": "8-10", "icon": "🐾", "title": "Første uker — møte snifferen", "summary": "Beagle-valper liker å sniffere allerede", "details": "Beagle-valper er små pakke-jegere. Etabler plass og rutiner. Navn-trening, sitt. De starter å åy/hyl allerede. Start sniffing-leker." },
+      { "period": "Uke 11-16", "weeks": "11-16", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Beagles elsker mennesker men kan være aggressiv mot ressurser", "details": "Introduser: Mennesker av alle aldre, barn, andre hunder, ulike miljøer. De kan være aggressiv over mat. Håndter ressurs-deling fra valpen." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en egenrådigt student", "summary": "Beagles lærer, så ignorerer de straks", "details": "Trening: Sitt, Komme, Bli, Gå i bånd. Matbelønning fungerer godt. Sniffing-trening er mer interessant for dem." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "De blir større, sterkere og mer egenrådige", "details": "De trenger daglig 45-60 minutter aktivitet — ideelt sett kombinasjon av gåing og sniffing-lek. Introduser sporing eller nosework-klasser." },
+      { "period": "År 1-4", "weeks": "52-208", "icon": "⭐", "title": "Voksendom", "summary": "En konsekvent egenrådighet", "details": "Voksen Beagle: Murr, energisk, og helt fokusert på lukter og mat. De er ennå kjærlig med mennesker. Vektkontroll er kritisk." },
+      { "period": "År 4+", "weeks": "208+", "icon": "🏆", "title": "Aldring av en frekkhet", "summary": "Beagles blir rolig men forblir egenrådige", "details": "Fra år 6-7 begynner de å være litt mindre energisk. Fra år 7: Halvårlige veterinærsjekker. Stram vektkontroll hele livet." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 75-100g",
+      "puppy3to6months": "3 måltider/dag, 125-150g",
+      "puppy6to12months": "2 måltider/dag, 150-200g",
+      "adult": "2 måltider/dag, 150-200g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7-8",
+      "allergies": ["Hvete (vanlig)", "Mais", "Soya"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Overvekt", "prevalence": "Svært vanlig", "description": "Beagles har ikke satt-signal. Vektkontroll er livskritisk." },
+      { "condition": "Ørebetennelse", "prevalence": "Svært vanlig", "description": "Hengeører og høy aktivitet. Rengjør ørene to ganger i uken." },
+      { "condition": "Wieberhund-type epilepsi", "prevalence": "Moderat", "description": "Arvelig epilepsi. Kan oppstå ved 6 måneders alder til flere år." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "Hypothyroidism", "prevalence": "Moderat", "description": "Skjoldbruskkirtelproblemer. Behandles enkelt." }
+    ],
+    "grooming": {
+      "shedding": "Moderat",
+      "brushing": "1-2 ganger per uke",
+      "bathing": "Hver 4-6 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "2-3 ganger per uke"
+    }
+  },
+  {
+    "id": "rottweiler",
+    "name": "Rottweiler",
+    "nameEn": "Rottweiler",
+    "emoji": "🛡️",
+    "image": "",
+    "origin": "Tyskland",
+    "group": "Moloss / Arbeidshund",
+    "size": { "height": "56-68 cm", "weight": "38-61 kg" },
+    "lifespan": "8-11 år",
+    "ratings": { "energy": 3, "familyFriendly": 4, "trainability": 4, "grooming": 1, "barking": 2 },
+    "traits": ["Beskyttende", "Intelligent", "Rolig"],
+    "shortDescription": "Den feilbedømt skummel beskyttelsen som er en stor troll når den kjenner deg.",
+    "funFacts": [
+      "Rottweilere ble opprinnelig brukt som herding og slaktehunder i Tyskland",
+      "De ble senere brukt som penge-bærer-hunder for bankfolk og kjøpmenn",
+      "Rottweilere har naturlig instinkt for å beskytte mennesker de elsker, men det er ikke aggresjon av natur",
+      "De er vanligvis stille hunder — de byr ikke veldig ofte eller høyt",
+      "Rottweilere kan bli deprimert uten deres mennesker omkring seg",
+      "Mange Rottweilere dør av hjertesykdom og kreft tidligere enn gjennomsnitttet"
+    ],
+    "personality": {
+      "description": "Rottweilere er store, mektige hundar designet for å arbeide og beskytte. De er intelligent, stille og naturlig beskyttende av sine mennesker. Men de er ikke aggressiv av natur — de er bare alvorlige.",
+      "bestFor": ["Erfarne hundeeiere", "Mennesker som kan gi dem konsekvent ledelse", "Folk som setter pris på en beskyttende kamerat", "Mennesker med stor plass"],
+      "notFor": ["Førstegangseiere uten veiledning", "Mennesker som liker en klassisk vennlig familiehund", "De som ikke har tid til konsekvent trening", "Mennesker som ønsker en liten, bærbar hund"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en stor ansvarsener", "summary": "Rottweilere trenger struktur og klare grenser", "details": "Kjøp: Matskåler, halsbånd, bånd, Kong XXL-leker, slicker-brush, fast seng. Hage: 1,5+ meter gjerde. Forbered: En treningsplan." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker — etabler ledelse", "summary": "Rottweilere søker veiledning og respekterer klare leder", "details": "Rottweiler-valper er allerede alvorlige og fokusert. Etabler rutiner og grenser. Vær konsekvent og rolig. Navn-trening, sitt, plass." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsvinduet", "summary": "DEN viktigste perioden for en Rottweiler", "details": "Introduser: Mange mennesker av alle aldre, barn, andre hunder, ulike miljøer. Hvis de blir dårlig sosialisert, kan de bli aggressiv." },
+      { "period": "Måned 5-12", "weeks": "20-52", "icon": "🎓", "title": "Grunntrening — formell og konsekvent", "summary": "Rottweiler-trening er ikke lek, det er arbeid", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i hæl, Slipp. Introduser kontrollteknikker. En veltrent Rottweiler er fantastisk, en dårlig trent er farlig." },
+      { "period": "Måned 12-24", "weeks": "52-104", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Fra valpe til ung voksen", "details": "De er store, sterke og intellektuelle nok til å teste grensene. De kan bli aggressiv mot andre hunder hvis ikke godt sosialisert. Introduser avansert obedience." },
+      { "period": "År 2-5", "weeks": "104-260", "icon": "⭐", "title": "Voksendom", "summary": "En ansvarsfull beskytting", "details": "Voksen Rottweiler: En stor, stille hund som er intenst fokusert på å beskytte sitt mennesker. De er ikke aggressiv med mennesker de vet tilhører." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en troll", "summary": "De blir langsommere men forblir dedikert", "details": "Rottweilere er større hunder med kort gjennomsnittlig levetid. Fra år 5: Halvårlige sjekker. Kreft og hjertesykdom er vanlig." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 200-300g",
+      "puppy3to6months": "3 måltider/dag, 400-550g",
+      "puppy6to12months": "2 måltider/dag, 600-800g",
+      "adult": "2 måltider/dag, 600-900g",
+      "senior": "2 måltider/dag, redusert mengde fra år 6-7",
+      "allergies": ["Hvete (vanlig)", "Mais", "Kylling", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Hjertesykdom", "prevalence": "Vanlig", "description": "Dilatert kardiomyopati er vanligste. Årlig sjekk fra år 5." },
+      { "condition": "Kreft", "prevalence": "Vanlig", "description": "Mange Rottweilere dør av kreft i senere år." },
+      { "condition": "Hofteleddsdysplasi", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "Albueleddsdysplasi", "prevalence": "Moderat", "description": "Stor rase-sykdom. Velg oppdrettere som tester." },
+      { "condition": "Bloat", "prevalence": "Moderat", "description": "Livstruende — to måltider daglig." }
+    ],
+    "grooming": {
+      "shedding": "Moderat året rundt",
+      "brushing": "1-2 ganger per uke",
+      "bathing": "Hver 4-8 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "dachshund",
+    "name": "Dachs",
+    "nameEn": "Dachshund",
+    "emoji": "🌭",
+    "image": "",
+    "origin": "Tyskland",
+    "group": "Jagthund / Gravhund",
+    "size": { "height": "13-27 cm", "weight": "3-12 kg" },
+    "lifespan": "12-16 år",
+    "ratings": { "energy": 4, "familyFriendly": 4, "trainability": 2, "grooming": 2, "barking": 4 },
+    "traits": ["Egensindig", "Modig", "Gravingegenist"],
+    "shortDescription": "Den små tapre jegeren med en stor personlighet og større oppfatning av sin egen størrelse.",
+    "funFacts": [
+      "Dachshunder ble avlet med korte bein og lange kropper spesifikt for å grave seg inn i badgerhull og jakte på badgere",
+      "De er berømt for å gravemye — det er ikke dårlig atferd, det er deres DNA",
+      "Dachshunder har et uforholdsmessig antall ryggradsprobl — deres lange rygg er tilbøyelig til intervertebral diskusprolaps",
+      "De har stor selvtillit som kommer fra deres jegerhistorie — de retter seg til større hunder uten frykt",
+      "Dachshunder ble brukt i Sør-Afrika for å jakte på leoparder",
+      "De er notorikfast stubborn — de ble avlet for å jobbe uavhengig"
+    ],
+    "personality": {
+      "description": "Dachshunder er små tapre jegere med store personligheter. De er kjærlig med mennesker de elsker, egenrådige om øst som interesserer dem, og helt uten selv-bevisstheten om sin egen størrelse.",
+      "bestFor": ["Mennesker som har humor omkring egenrådighet", "Familier med barn", "Folk i leiligheter (små men energisk)", "De som liker små, interessante kamerat"],
+      "notFor": ["Mennesker som forventer lydighet", "De som ikke liker å grave", "Folk som ikke kan håndtere betydelig barking", "Mennesker med alvorlige ryggproblemer i huset"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en liten gravemineral", "summary": "Dachshunde trenger sikring og må holdes av gulvet", "details": "Kjøp: Liten hundepute, matskåler, halsbånd, bånd, Kong-leker, slicker-brush. Forbered: Et område hvor det er trygt å grave. Rygg-sikring: Ingen hopping." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker av en egenrådighet", "summary": "Dachshund-valper er små men allerede modig", "details": "Etabler sikker område og rutiner. De er små nok til å skade seg selv. Navn-trening, sitt. De starter allerede å grave. Start trening å redusere barking." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for mennesker og større hunder", "details": "Introduser: Mennesker, barn, større hunder. Hvis de blir skremte av større hunder når unge, kan de bli aggressiv senere." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en egenrådighet", "summary": "Dachshunde lærer men velger å ignorere", "details": "Trening: Sitt, Komme, Bli, Gå i bånd. Matbelønning fungerer. De trenger 30-45 minutter daglig aktivitet." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Større, sterkere og ennå mer egenrådige", "details": "De blir mindre interessert i lysding og mer interessert i sitt eget agenda. De kan bli aggressiv over mat eller leker. Daglig 45-60 minutter aktivitet." },
+      { "period": "År 1-6", "weeks": "52-312", "icon": "⭐", "title": "Voksendom", "summary": "En liten, komplisert, kjærlig kamerat", "details": "Voksen Dachshund: Murr, egenrådige, og helt fokusert på sitt eget agenda. De blir ikke mindre egenrådige. Rygg-sikring blir viktigere." },
+      { "period": "År 6+", "weeks": "312+", "icon": "🏆", "title": "Aldring av en egenrådighet", "summary": "Ryggproblemer og oppførselsproblemer forverres", "details": "Fra år 6-7 begynner rygg-problemer. Mange utvikler IVDD som krever kirurgi. De blir mer smertefulle og dermed mer grumpy." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "3-4 måltider/dag, 50-75g",
+      "puppy3to6months": "3 måltider/dag, 75-100g",
+      "puppy6to12months": "2 måltider/dag, 100-125g",
+      "adult": "2 måltider/dag, 75-125g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7-8",
+      "allergies": ["Hvete (vanlig)", "Mais", "Soya", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "IVDD (Intervertebral Diskus Sykdom)", "prevalence": "Svært vanlig", "description": "Ryggproblemer fra lang kropp. Mange trenger kirurgi." },
+      { "condition": "Ørebetennelse", "prevalence": "Vanlig", "description": "Lange hengeører. Rengjør ørene ukentlig." },
+      { "condition": "Patellaluksasjon", "prevalence": "Moderat", "description": "Løs kneledd. Kan trenge kirurgi." },
+      { "condition": "Epilepsi", "prevalence": "Moderat", "description": "Arvelig epilepsi forekommer." },
+      { "condition": "Øyeproblemer", "prevalence": "Moderat", "description": "Progressive retinal atrophy (PRA) og katarakt. DNA-test tilgjengelig." }
+    ],
+    "grooming": {
+      "shedding": "Moderat (lang-hål) til lite (glatt-hål)",
+      "brushing": "2-3 ganger per uke for lang-hål",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 2-3 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "poodle",
+    "name": "Puddel",
+    "nameEn": "Poodle",
+    "emoji": "🧶",
+    "image": "",
+    "origin": "Frankrike/Tyskland",
+    "group": "Gjenfinnings-hund / Intellektuell",
+    "size": { "height": "35-60 cm (avhengig av type)", "weight": "5-32 kg (avhengig av type)" },
+    "lifespan": "12-15 år",
+    "ratings": { "energy": 4, "familyFriendly": 5, "trainability": 5, "grooming": 5, "barking": 3 },
+    "traits": ["Intelligent", "Atletisk", "Vennlig"],
+    "shortDescription": "Den elegante intelligent som er en av de smarteste rasene — veldig treningsbar og hypoallergisk.",
+    "funFacts": [
+      "Pudler ble opprinnelig avlet i Tyskland som jagthunder for å hente fågel fra vann — 'poodle' kommer fra 'Pudelhund'",
+      "Pudler har ikke hudskudd (eller meget lite) fordi deres pelslag er helt annerledes enn de fleste andre hunderaser",
+      "De er den nest mest intelligente hunderasen etter Border Collie og kan lære kommandoer på bare få repetisjoner",
+      "Pudler kommer i tre størrelser: Standard (35-60 cm), Miniature (28-35 cm), og Toy (under 28 cm)",
+      "Puddelpelsen vokser hele året — de trenger regelmessig grooming eller blir matvill",
+      "Pudler var berømt brukt i franske sirkuser og som underholdningshunder på grunn av deres intelligens og eleganse"
+    ],
+    "personality": {
+      "description": "Pudler er intelligente, atletiske og vennlige. De elsker å være med mennesker og er naturlig sosiable. De trives med trening og mental stimulering og blir deprimert uten det.",
+      "bestFor": ["Familier som ønsker en intelligent og trainingbar hund", "Mennesker som liker grooming", "Alergikere (hypoallergisk pels)", "De som ønsker et universalt talent"],
+      "notFor": ["Mennesker som ikke vil investere i grooming", "De som ønsker en rolig sofahund", "Folk uten tid til mental stimulering", "Mennesker som har lav allergi-tålmodighet"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en intelligent kamerat", "summary": "Pudler trenger grooming fra dag en", "details": "Kjøp: Matskåler, halsbånd, bånd, Kong-leker, slicker-brush, undercoat rake, hundeshampoo av høy kvalitet. Forbered: Grooming-rutiner og mentale oppgaver." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker — møte med intelligensen", "summary": "Puddel-valper er allerede kloke", "details": "Pudler-valper er små geniuser fra dag en. Etabler rutiner. Navn-trening (de lærer det umiddelbart), sitt, plass. Start grooming-vaning fra dag en." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for verden", "details": "Introduser: Mennesker av alle aldre, barn, andre hunder, ulike miljøer, lyder. Pudler er naturlig venlige. De blir rolig omkring diverse mennesker og situasjoner." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening — en glede for en intelligent hund", "summary": "Pudler elsker å lære", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i bånd, Slipp. Pudler lører raskt og husker for alltid. Korte økter på 5-10 minutter er tilstrekkelig." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Mer energi og fokus", "details": "Pudler-ungdommer blir litt større og mer energisk. De trenger daglig 45-60 minutter aktivitet. Introduser avansert obedience eller agility." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom — en allsidig kamerat", "summary": "Pudler blomstrer med trening og oppgaver", "details": "Voksen Pudel: Elegant, intelligent, og helt fokusert på mennesket sitt. De egner seg for agility, obedience, terapihund-arbeid, sporing." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en evig student", "summary": "De lærer og blomstrer hele livet", "details": "Pudler jobber ofte helt til de er 12-15 år gamle. Mental stimulering blir viktigere når de blir eldre. Grooming-behoven forblir samme." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 100-150g (Standard); 50-75g (Toy)",
+      "puppy3to6months": "3 måltider/dag, 150-250g (Standard); 75-125g (Toy)",
+      "puppy6to12months": "2 måltider/dag, 200-350g (Standard); 100-150g (Toy)",
+      "adult": "2 måltider/dag, 200-350g (Standard); 100-150g (Toy)",
+      "senior": "2 måltider/dag, redusert mengde fra år 7-8",
+      "allergies": ["Korn (noen individer)", "Kylling", "Meieriprodukter"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Hip dysplasia", "prevalence": "Moderat (Standard)", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "PRA (Progressive Retinal Atrophy)", "prevalence": "Moderat", "description": "Arvelig øyesykdom. DNA-test tilgjengelig." },
+      { "condition": "Sebaceous adenitis", "prevalence": "Moderat", "description": "Hudproblemer. Genetisk screening tilgjengelig." },
+      { "condition": "Epilepsi", "prevalence": "Moderat", "description": "Arvelig epilepsi kan oppstå." },
+      { "condition": "Bloat (Standard Poodles)", "prevalence": "Moderat", "description": "To måltider daglig, ingen hard trening rett etter mat." }
+    ],
+    "grooming": {
+      "shedding": "Minimalt — hypoallergisk",
+      "brushing": "3-4 ganger per uke hele året",
+      "bathing": "Hver 4-6 uke",
+      "professionell grooming": "Hver 6-8 uker",
+      "nails": "Hver 4-6 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "boxer",
+    "name": "Boxer",
+    "nameEn": "Boxer",
+    "emoji": "🥊",
+    "image": "",
+    "origin": "Tyskland",
+    "group": "Moloss / Arbeidshund",
+    "size": { "height": "53-63 cm", "weight": "25-32 kg" },
+    "lifespan": "8-10 år",
+    "ratings": { "energy": 4, "familyFriendly": 5, "trainability": 3, "grooming": 1, "barking": 3 },
+    "traits": ["Leken", "Loyal", "Vaktsom"],
+    "shortDescription": "Den muskuløse men hjerteskjøre familiehunden som tror den er småbarnet ditt.",
+    "funFacts": [
+      "Boxers ble avlet i Tyskland for dogfighting og jakt, men har blitt fredelige familiehunder",
+      "De har en karakteristisk 'underbite' — den nedre kjeven stikker ut foran den øvre",
+      "Boxers bruker frambenene sine til å 'bokse' eller 'pawnde' når de er leken — det er hvordan de kom til sitt navn",
+      "Mange Boxers er medfødt døve på det ene eller begge ørene, spesielt hvite eller hvitt-merket Boxers",
+      "Boxers har et hjerte som er større i forhold til kroppen deres, men er også tilbøyelige til hjertesykdom",
+      "De er berømt for å drikke vann ved å 'dyppe' hele snuten i skålen og sprøyte det ut igjen"
+    ],
+    "personality": {
+      "description": "Boxers er store, muskuløse hunder med store hjerta. De er leken, loyal, og naturlig beskyttende av sin familie. De er ikke aggressiv med mennesker de kjenner, men kan være forsiktige med fremmede.",
+      "bestFor": ["Familier med barn", "Mennesker som ønsker en beskyttende kamerat", "Folk som liker leken energi", "De som er aktiv"],
+      "notFor": ["Mennesker som ikke har tid til aktivitet", "De som ønsker en stille, reservert hund", "Mennesker som forventer tolling av kommandoer", "Folk i svært varme klima"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en muskelknutt", "summary": "Boxers trenger aktivitet og grenser", "details": "Kjøp: Matskåler, halsbånd, bånd, Kong XXL-leker, slicker-brush (lite behov), fast seng. Hage: 1,5+ meter gjerde. Forbered: En aktivitetsplan." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker — møte med leken motorhund", "summary": "Boxer-valper er små lovemaskiner", "details": "Boxer-valper er leken, energisk, og helt fokusert på mennesker. Etabler rutiner. Navn-trening, sitt, plass. Vær klar på grenser — små 'hop' blir store når de veier 30 kg." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for mennesker og andre hunder", "details": "Introduser: Mennesker av alle aldre, barn, andre hunder, ulike miljøer. Boxers er naturlig venlige men kan være beskyttende. Håndter fra valpen." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en egensindig muskelknutt", "summary": "Boxers lærer men velger når de følger kommandoer", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i bånd. Boxers lærer raskt men er ikke alltid villig. Matbelønning fungerer. De trenger daglig 45-60 minutter aktivitet." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "Større, sterkere og ennå mer leken", "details": "Boxer-ungdommer er svært energisk og fysisk sterke. De kan være grovt lekende og treffer mennesker med lemmene eller hodet ved ulykke. Introduser strukturert aktivitet: Agility, fetch, jogging." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom — en loyal familiekamerat", "summary": "Voksen Boxer er en fantastisk familiehund", "details": "Voksen Boxer: Muskuløs, leken, og helt fokusert på familien sin. De er naturlig beskyttende men ikke aggressiv med mennesker de kjenner. Daglig aktivitet er viktig." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en troll som aldri ble stor", "summary": "De blir langsommere men forblir leken", "details": "Fra år 6-7 begynner helseproblemer å dukke opp. Halv-årlige veterinærsjekker. Hjertesykdom er vanlig. De blir mindre mobil men forblir leken." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 200-300g",
+      "puppy3to6months": "3 måltider/dag, 350-450g",
+      "puppy6to12months": "2 måltider/dag, 450-600g",
+      "adult": "2 måltider/dag, 450-600g",
+      "senior": "2 måltider/dag, redusert mengde fra år 6-7",
+      "allergies": ["Hvete (vanlig)", "Mais", "Soya"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Hjertesykdom", "prevalence": "Vanlig", "description": "Arytmi og dilatert kardiomyopati. Årlig sjekk fra år 5 obligatorisk." },
+      { "condition": "Bloat", "prevalence": "Moderat", "description": "Livstruende — to måltider daglig, ingen hard trening rett etter mat." },
+      { "condition": "Kreft", "prevalence": "Vanlig", "description": "Mange Boxers dør av kreft i senere år." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "Medfødt deafness", "prevalence": "Moderat (hvite/hvitt-merket)", "description": "Spesielt hvite Boxers. Høretest kan gjøres på valper." }
+    ],
+    "grooming": {
+      "shedding": "Moderat året rundt",
+      "brushing": "1-2 ganger per uke",
+      "bathing": "Hver 4-8 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "jack-russell-terrier",
+    "name": "Jack Russell Terrier",
+    "nameEn": "Jack Russell Terrier",
+    "emoji": "⚡",
+    "image": "",
+    "origin": "Storbritannia",
+    "group": "Terrier / Jagthund",
+    "size": { "height": "25-30 cm", "weight": "6-8 kg" },
+    "lifespan": "13-16 år",
+    "ratings": { "energy": 5, "familyFriendly": 3, "trainability": 2, "grooming": 2, "barking": 5 },
+    "traits": ["Energisk", "Egensindig", "Modig"],
+    "shortDescription": "Den lille energibomben som tror den er fem ganger større enn den er.",
+    "funFacts": [
+      "Jack Russell Terriers ble avlet av en prest som het Jack Russell for å jakte på reven",
+      "De er berømt for å være det mest energiske hund per kilo av alle raser",
+      "Jack Russells kan hoppe 5 ganger sin egen høyde — de kan hoppe ut av gjerde som mennesker kan hoppe av en stol",
+      "De har meget høy drivstyrke for å jakte og tygge — de vil grave, grave, og grave hvis de er lei",
+      "Jack Russells byr ekstremt — de byr som en advarsel, som en kommunikasjon, som en feiring",
+      "De ble berømt igjen i moderne tid gjennom Frasier-showet hvor Martins hund Eddie var en Jack Russell"
+    ],
+    "personality": {
+      "description": "Jack Russell Terriers er små, energisk hunder med stor personlighet. De er tapre, egenrådige, og fullstendig uten selv-bevissthet om sin egen størrelse. De er ikke fleksible og krever et menneske som kan håndtere deres intensitet.",
+      "bestFor": ["Mennesker med stor energi og humor", "Folk som kan gi dem jobb og stimulering", "Mennesker som tåler høy barking", "De som liker små, interessante hundar"],
+      "notFor": ["Mennesker som ønsker en rolig hund", "Appartement-beboere som liker stillhet", "De som forventer lydighet", "Mennesker i stille miljøer"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en energibombe", "summary": "Jack Russells trenger sikring og aktivitet", "details": "Kjøp: Liten hundepute, matskåler, justerbart halsbånd, solid bånd, Kong-leker, slicker-brush. Hage: 1,5+ meter gjerde med sikring mot hopping og graving. Forbered: En aktivitetsplan." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker av en dynamo", "summary": "Jack Russell-valper er små tornado", "details": "Jack Russell-valper er allerede hyperaktiv og egenrådige. Etabler rutiner og grenser. Navn-trening, sitt. De er naturlig jegere — start å arbeid med dette fra dag en." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for mennesker og andre små hunder", "details": "Introduser: Mennesker av alle aldre, barn (merk: små barn kan bli skramet av deres energi), andre små hunder, ulike miljøer. Jack Russells kan være aggressiv med andre små dyr." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en uvilliger elev", "summary": "Jack Russells lærer når de interesserer seg", "details": "Trening: Sitt, Komme (svært viktig fordi de rømmer), Bli, Gå i bånd. Jack Russells lærer raskt men velger når de følger kommandoer. Korte økter på 5-10 minutter. De trenger daglig 60-90 minutter aktivitet." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen — puberteten av kaos", "summary": "De blir større og enda mer egenrådige", "details": "Jack Russell-ungdommer kan bli aggressiv mot andre små hunder eller dyr hvis ikke godt sosialisert. De blir sterkere og kan hoppe høyere. De kan bli destruktive hvis ikke stimulert nok." },
+      { "period": "År 1-6", "weeks": "52-312", "icon": "⭐", "title": "Voksendom — en arbeidsmaskine", "summary": "Voksen Jack Russell er konstant energisk", "details": "Voksen Jack Russell: Små, energisk, og helt fokusert på sitt eget agenda. De blir ikke mindre energisk eller mindre egenrådige. De blomstrer med jobb: Agility, sporing, jakt." },
+      { "period": "År 6+", "weeks": "312+", "icon": "🏆", "title": "Aldring av en evig ungdom", "summary": "De blir langsommere men forblir energisk", "details": "Fra år 6-7 begynner de å roe seg litt, men de forblir energisk hele livet. Fra år 7: Halvårlige veterinærsjekker. De blir ikke mindre villfarne eller mindre barking — de blir bare fysisk tregere." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "3-4 måltider/dag, 50-75g",
+      "puppy3to6months": "3 måltider/dag, 75-100g",
+      "puppy6to12months": "2 måltider/dag, 100-125g",
+      "adult": "2 måltider/dag, 75-125g",
+      "senior": "2 måltider/dag, redusert mengde fra år 8-9",
+      "allergies": ["Hvete (vanlig)", "Mais", "Kylling"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Patellaluksasjon", "prevalence": "Vanlig", "description": "Løst kneledd. Kan trenge kirurgi." },
+      { "condition": "Legg-Calve-Perthes sykdom", "prevalence": "Moderat", "description": "Hofteproblemer. Kan trenge kirurgi." },
+      { "condition": "Deafness", "prevalence": "Moderat", "description": "Spesielt hvite eller hvitt-merket Jack Russells. Høretest anbefalt." },
+      { "condition": "Epilepsi", "prevalence": "Moderat", "description": "Arvelig epilepsi kan oppstå." },
+      { "condition": "Glaukom", "prevalence": "Moderat", "description": "Øyeproblemer. Årlig øyesjekk anbefalt." }
+    ],
+    "grooming": {
+      "shedding": "Moderat året rundt",
+      "brushing": "1-2 ganger per uke",
+      "bathing": "Hver 4-6 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "bernese-mountain-dog",
+    "name": "Berner Sennenhund",
+    "nameEn": "Bernese Mountain Dog",
+    "emoji": "🏔️",
+    "image": "",
+    "origin": "Sveits",
+    "group": "Arbeids-hund / Trekk-hund",
+    "size": { "height": "58-70 cm", "weight": "36-50 kg" },
+    "lifespan": "7-10 år",
+    "ratings": { "energy": 3, "familyFriendly": 5, "trainability": 4, "grooming": 3, "barking": 2 },
+    "traits": ["Loyal", "Rolig", "Kjærlig"],
+    "shortDescription": "Den store, deilige alpehunden som elsker sin familie og kalde væremidler.",
+    "funFacts": [
+      "Berner Sennenhunder ble avlet i Sveits for å trekke sleder og drive kyr på alpebeiter",
+      "De har en karakteristisk tre-farge pelsmønster: sort, hvit og rustfarget",
+      "Berner Sennenhunder har veldig kort gjennomsnittlig levetid (7-10 år) på grunn av innavl og helseproblemer",
+      "De kan trekke 10 ganger sin egen vekt — de er uvanlig sterke",
+      "Berner Sennenhunder ble nesten utslettet under andre verdenskrig men ble reddet av entusiaster",
+      "De elsker snø og kaldt klima — de blir veldig ukomfortable i varme"
+    ],
+    "personality": {
+      "description": "Berner Sennenhunder er store, kjærlige hunder designet for arbeid i snøen. De er loyal, rolig, og naturlig beskyttende av sin familie. De er ikke aggressiv med mennesker de kjenner, men kan være forsiktige med fremmede.",
+      "bestFor": ["Familier med barn", "Mennesker i kaldt klima", "Folk som ønsker en stor, kjærlig kamerat", "De som har tid til grooming"],
+      "notFor": ["Varmt klima", "Mennesker som forventer lang levetid", "De som ikke kan håndtere betydelig hårfelling", "Folk i små leiligheter"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en stor alphund", "summary": "Berner Sennenhunder trenger plass og aktivitet", "details": "Kjøp: Stor hundepute, matskåler, halsbånd, bånd, Kong XXL-leker, slicker-brush og undercoat rake (mye hårfelling!). Hage: 1,5+ meter gjerde. Forbered deg på daglig grooming." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker — møte med den store kjærlingen", "summary": "Berner-valper er store små trollmenn", "details": "Berner-valper er allerede rolige og fokusert på mennesker. Etabler rutiner. Navn-trening, sitt, plass. De vokser veldig fort — begynn grooming-vaning nå." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for mennesker og aktiviteter", "details": "Introduser: Mennesker av alle aldre, barn, andre hunder, ulike miljøer. Berner Sennenhunder er naturlig venlige. De blir rolig omkring diverse mennesker." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en villig student", "summary": "Berner Sennenhunder lærer raskt og er villige", "details": "Trening: Sitt, Dekk, Bli, Kom, Gå i bånd. Berner Sennenhunder lærer raskt og er motivated av positive forsterkning. Korte økter på 5-10 minutter. De trenger daglig 45-60 minutter aktivitet." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "De blir større og sterkere", "details": "Berner-ungdommer blir store og muskuløse. De kan trekke veldig hardt i bånd. De er fortsatt rolige og villige. Introduser trekk-aktiviteter eller carting hvis mulig." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom — den perfekte familiehund", "summary": "Voksen Berner er en fantastisk kamerat", "details": "Voksen Berner Sennenhund: Stor, rolig, og helt fokusert på familien sin. De er naturlig beskyttende men ikke aggressiv. De elsker å dra sleder eller carry ting." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en kjærling", "summary": "De blir langsommere og helseproblemer oppstår", "details": "Fra år 5-6 begynner helseproblemer. Halv-årlige veterinærsjekker. Kreft og hjertesykdom er vanlig. De blir mindre mobil men forblir kjærling hele livet." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "4 måltider/dag, 300-400g",
+      "puppy3to6months": "3 måltider/dag, 450-600g",
+      "puppy6to12months": "2 måltider/dag, 600-800g",
+      "adult": "2 måltider/dag, 600-800g",
+      "senior": "2 måltider/dag, redusert mengde fra år 5-6",
+      "allergies": ["Hvete (vanlig)", "Mais", "Kylling"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "Kreft", "prevalence": "Svært vanlig", "description": "Hemangiosarkom og andre former. Mange Berner dør av kreft i fem-seks år." },
+      { "condition": "Hip dysplasia", "prevalence": "Vanlig", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "Albueleddsdysplasi", "prevalence": "Vanlig", "description": "Stor rase-sykdom. Velg oppdrettere som tester." },
+      { "condition": "Bloat", "prevalence": "Moderat", "description": "Livstruende — to måltider daglig, ingen hard trening rett etter mat." },
+      { "condition": "Degenerativ myelopati (DM)", "prevalence": "Moderat", "description": "Ryggradsykdom. DNA-test tilgjengelig." }
+    ],
+    "grooming": {
+      "shedding": "Mye året rundt",
+      "brushing": "3-4 ganger per uke, daglig under fellingssesongen",
+      "bathing": "Hver 4-8 uke eller ved behov",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  },
+  {
+    "id": "pembroke-welsh-corgi",
+    "name": "Pembroke Welsh Corgi",
+    "nameEn": "Pembroke Welsh Corgi",
+    "emoji": "👑",
+    "image": "",
+    "origin": "Wales, Storbritannia",
+    "group": "Herder",
+    "size": { "height": "25-30 cm", "weight": "11-15 kg" },
+    "lifespan": "12-13 år",
+    "ratings": { "energy": 4, "familyFriendly": 5, "trainability": 3, "grooming": 3, "barking": 3 },
+    "traits": ["Modig", "Intelligen", "Affeksjonsful"],
+    "shortDescription": "Den små kongerske herding-hunden med masse personlighet og enda mer egen oppfatning av viktig.",
+    "funFacts": [
+      "Pembroke Welsh Corgis ble avlet i Wales for å drive kyr og sau — de ble kalt 'korts og dverghunder'",
+      "Corgis er kongehusets favoritt-hund — Dronning Elizabeth II hadde over 30 Corgis i løpet av sitt liv",
+      "De har veldig korte ben og lange kropper — de kan bevege seg under plantene ved grasing dyr uten å slå seg",
+      "Corgis kommer i to typer: Pembroke (uten hale) og Cardigan (med hale) — Pembroke er populærere",
+      "De ble brukt til å drive hundeflokker under første verdenskrig fordi de var små nok til å passe under større hunder",
+      "Corgis har menneskelik ansiktsuttrykk som gjør dem ekstra attraktive"
+    ],
+    "personality": {
+      "description": "Pembroke Welsh Corgis er små, intelligente hunder med store personligheter. De er modig, affeksjonsfulle, og naturlig beskyttende av sin familie. De har en stor oppfatning av sin egen viktighet og handler ofte som om de er kongerlige.",
+      "bestFor": ["Familier med barn", "Folk som liker små, interessante hundar", "Mennesker som har humor omkring egenrådighet", "De som setter pris på intelligens"],
+      "notFor": ["Mennesker som forventer lydighet", "De som ikke liker moderat barking", "Folk uten tid til grooming", "Mennesker som er allergisk til hundehår"]
+    },
+    "timeline": [
+      { "period": "Før valpen kommer", "weeks": "Forberedelse", "icon": "🏠", "title": "Forberedelse av en små kongs", "summary": "Corgis trenger plass og mental stimulering", "details": "Kjøp: Liten/medium hundepute, matskåler, halsbånd, bånd, Kong-leker, slicker-brush, undercoat rake. Hage: Sikring av gjerde (de er små men dyktige unnslipper). Forbered: Grooming-rutiner." },
+      { "period": "Uke 8-12", "weeks": "8-12", "icon": "🐾", "title": "Første uker av en mini-konge", "summary": "Corgi-valper er små leder fra dag en", "details": "Corgi-valper er allerede selvbevisst og intelligent. Etabler rutiner og grenser fra dag en. Navn-trening, sitt. De lærer raskt men velger når de følger kommandoer." },
+      { "period": "Uke 13-20", "weeks": "13-20", "icon": "⚡", "title": "Sosialiseringsperioden", "summary": "Eksponering for mennesker og andre hunder", "details": "Introduser: Mennesker av alle aldre, barn, andre hunder, ulike miljøer. Corgis er naturlig venlige men kan bli territoriale. Håndter ressurs-deling fra valpen." },
+      { "period": "Måned 4-8", "weeks": "16-32", "icon": "🎓", "title": "Grunntrening av en mini-motstandere", "summary": "Corgis lærer raskt men er egenrådige", "details": "Trening: Sitt, Komme, Bli, Gå i bånd. Corgis lærer raskt men velger når de følger kommandoer. Matbelønning fungerer. De trenger daglig 30-45 minutter aktivitet." },
+      { "period": "Måned 8-14", "weeks": "32-56", "icon": "🔥", "title": "Ungdomsfasen", "summary": "De blir større og mer egenrådige", "details": "Corgi-ungdommer blir større og mer selvbevisst. De kan bli grovt leken og treffer mennesker med hodet når de springer rundt. De kan bli aggressiv over mat eller leker." },
+      { "period": "År 1-5", "weeks": "52-260", "icon": "⭐", "title": "Voksendom — den Mini-Majestet", "summary": "Voksen Corgi er full av personlighet", "details": "Voksen Corgi: Liten, intelligent, og helt overbevist om sin egen viktighet. De er kjærlig med familie men kan være reservert med fremmede. De blomstrer med jobb: Agility, herding-klasser." },
+      { "period": "År 5+", "weeks": "260+", "icon": "🏆", "title": "Aldring av en mini-royalty", "summary": "De blir langsommere men forblir egosentrisk", "details": "Fra år 6-7 begynner rygg-problemer å dukke opp (som med Dachshunds). Fra år 7: Halvårlige veterinærsjekker. De blir mindre mobil men ikke mindre selvbevisst." }
+    ],
+    "feeding": {
+      "puppy8to12weeks": "3-4 måltider/dag, 75-100g",
+      "puppy3to6months": "3 måltider/dag, 125-150g",
+      "puppy6to12months": "2 måltider/dag, 150-200g",
+      "adult": "2 måltider/dag, 150-200g",
+      "senior": "2 måltider/dag, redusert mengde fra år 7-8",
+      "allergies": ["Hvete (vanlig)", "Mais", "Kylling"],
+      "avoid": ["Sjokolade", "Druer/rosiner", "Løk/hvitløk", "Xylitol", "Avokado"]
+    },
+    "health": [
+      { "condition": "IVDD (Intervertebral Diskus Sykdom)", "prevalence": "Vanlig", "description": "Ryggproblemer fra lang kropp. Vektkontroll og rygg-sikring er kritisk." },
+      { "condition": "Hip dysplasia", "prevalence": "Moderat", "description": "Velg oppdrettere med HD-røntgen." },
+      { "condition": "PRA (Progressive Retinal Atrophy)", "prevalence": "Moderat", "description": "Arvelig øyesykdom. DNA-test tilgjengelig." },
+      { "condition": "Epilepsi", "prevalence": "Moderat", "description": "Arvelig epilepsi kan oppstå." },
+      { "condition": "Overvekt", "prevalence": "Vanlig", "description": "Corgis liker mat. Stram porsjonskontroll er viktig for rygg-helse." }
+    ],
+    "grooming": {
+      "shedding": "Mye året rundt",
+      "brushing": "3-4 ganger per uke, daglig under fellingssesongen",
+      "bathing": "Hver 4-6 uke",
+      "nails": "Hver 3-4 uke",
+      "teeth": "3-4 ganger per uke"
+    }
+  }
+]

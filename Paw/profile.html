@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min profil - PAW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #F0F4F8; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <span class="text-3xl font-bold" style="color: #1B3A5C;">🐾</span>
+                    <span class="text-2xl font-bold" style="color: #1B3A5C;">PAW</span>
+                </a>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600">Hjem</a>
+                    <button id="logoutBtn" class="px-4 py-2 rounded-lg text-white font-medium" style="background-color: #E8364F;">Logg ut</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Content -->
+    <div class="pt-24 pb-12 px-4">
+        <div class="max-w-4xl mx-auto">
+            <!-- User Info -->
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                <div class="flex items-center gap-6 mb-6">
+                    <img id="userPhoto" src="" alt="Bruker" class="w-24 h-24 rounded-full">
+                    <div>
+                        <h1 class="text-3xl font-bold" style="color: #1B3A5C;" id="userName">Navn</h1>
+                        <p class="text-gray-600" id="userEmail">E-post</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Dogs Section -->
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-2xl font-bold" style="color: #1B3A5C;">Mine hunder</h2>
+                    <button id="addDogBtn" class="px-4 py-2 rounded-lg text-white font-medium" style="background-color: #2E75B6;">
+                        + Legg til hund
+                    </button>
+                </div>
+
+                <div id="dogsList" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Dogs will be listed here -->
+                </div>
+
+                <div id="noDogs" class="text-center py-8 text-gray-500">
+                    <p class="text-lg">Du har ikke lagt til noen hunder ennå.</p>
+                </div>
+            </div>
+
+            <!-- Add Dog Modal (Hidden by default) -->
+            <div id="addDogModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+                <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4">
+                    <h3 class="text-2xl font-bold mb-6" style="color: #1B3A5C;">Legg til din hund</h3>
+
+                    <form id="addDogForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2" style="color: #1B3A5C;">Hunnens navn</label>
+                            <input type="text" id="dogName" required class="w-full px-4 py-2 border-2 rounded-lg focus:outline-none" style="border-color: #E0E0E0;">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold mb-2" style="color: #1B3A5C;">Rase</label>
+                            <select id="dogBreed" required class="w-full px-4 py-2 border-2 rounded-lg focus:outline-none" style="border-color: #E0E0E0;">
+                                <option value="">Velg en rase</option>
+                                <!-- Options will be populated -->
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold mb-2" style="color: #1B3A5C;">Fødselsdato</label>
+                            <input type="date" id="dogBirthdate" required class="w-full px-4 py-2 border-2 rounded-lg focus:outline-none" style="border-color: #E0E0E0;">
+                        </div>
+
+                        <div class="flex gap-4">
+                            <button type="submit" class="flex-1 px-4 py-2 rounded-lg text-white font-medium" style="background-color: #2E75B6;">
+                                Legg til
+                            </button>
+                            <button type="button" id="cancelBtn" class="flex-1 px-4 py-2 rounded-lg font-medium" style="background-color: #E0E0E0; color: #666;">
+                                Avbryt
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Favorite Breeds Section -->
+            <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                <h2 class="text-2xl font-bold mb-6" style="color: #1B3A5C;">Favoritttraser</h2>
+                <div id="favoritesList" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Favorites will be listed here -->
+                </div>
+                <div id="noFavorites" class="text-center py-8 text-gray-500">
+                    <p class="text-lg">Du har ikke favoritttraser ennå. Besøk raseguider for å legge til!</p>
+                </div>
+            </div>
+
+            <!-- Quiz History Section -->
+            <div class="bg-white rounded-lg shadow-lg p-8">
+                <h2 class="text-2xl font-bold mb-6" style="color: #1B3A5C;">Quiz-historikk</h2>
+                <div id="quizHistory" class="space-y-4">
+                    <!-- Quiz history will be listed here -->
+                </div>
+                <div id="noQuizHistory" class="text-center py-8 text-gray-500">
+                    <p class="text-lg">Du har ikke tatt noen quiz ennå.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 mt-16">
+        <div class="max-w-6xl mx-auto text-center text-gray-400 text-sm">
+            <p>&copy; 2024 PAW - Hunderaseguide.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        let allBreeds = [];
+        let userDogs = [];
+        let userFavorites = [];
+        let quizHistory = [];
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Check auth
+            const user = JSON.parse(localStorage.getItem('pawUser') || '{}');
+            if (!user.uid) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            // Load user data
+            document.getElementById('userName').textContent = user.displayName || 'Bruker';
+            document.getElementById('userEmail').textContent = user.email || '';
+            document.getElementById('userPhoto').src = user.photoURL || 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23999"><circle cx="12" cy="12" r="10"/></svg>';
+
+            // Load breeds
+            try {
+                const response = await fetch('data/breeds.json');
+                const data = await response.json();
+                allBreeds = data.breeds;
+                populateBreedSelect();
+            } catch (error) {
+                console.error('Error loading breeds:', error);
+            }
+
+            // Load user's data from localStorage
+            loadUserData(user.uid);
+
+            // Setup event listeners
+            document.getElementById('logoutBtn').addEventListener('click', logout);
+            document.getElementById('addDogBtn').addEventListener('click', () => {
+                document.getElementById('addDogModal').classList.remove('hidden');
+            });
+            document.getElementById('cancelBtn').addEventListener('click', () => {
+                document.getElementById('addDogModal').classList.add('hidden');
+            });
+            document.getElementById('addDogForm').addEventListener('submit', addDog);
+        });
+
+        function populateBreedSelect() {
+            const select = document.getElementById('dogBreed');
+            allBreeds.forEach(breed => {
+                const option = document.createElement('option');
+                option.value = breed.id;
+                option.textContent = breed.name;
+                select.appendChild(option);
+            });
+        }
+
+        function loadUserData(userId) {
+            const savedData = localStorage.getItem(`pawUserData_${userId}`);
+            if (savedData) {
+                const data = JSON.parse(savedData);
+                userDogs = data.dogs || [];
+                userFavorites = data.favorites || [];
+                quizHistory = data.quizHistory || [];
+            }
+            displayDogs();
+            displayFavorites();
+            displayQuizHistory();
+        }
+
+        function addDog(e) {
+            e.preventDefault();
+            const name = document.getElementById('dogName').value;
+            const breedId = document.getElementById('dogBreed').value;
+            const birthdate = document.getElementById('dogBirthdate').value;
+
+            const dog = {
+                id: Date.now(),
+                name,
+                breedId,
+                birthdate,
+                addedDate: new Date().toISOString()
+            };
+
+            userDogs.push(dog);
+            saveUserData();
+            displayDogs();
+
+            document.getElementById('addDogForm').reset();
+            document.getElementById('addDogModal').classList.add('hidden');
+        }
+
+        function removeDog(dogId) {
+            userDogs = userDogs.filter(d => d.id !== dogId);
+            saveUserData();
+            displayDogs();
+        }
+
+        function displayDogs() {
+            const list = document.getElementById('dogsList');
+            const noDogs = document.getElementById('noDogs');
+
+            if (userDogs.length === 0) {
+                list.innerHTML = '';
+                noDogs.classList.remove('hidden');
+                return;
+            }
+
+            noDogs.classList.add('hidden');
+            list.innerHTML = userDogs.map(dog => {
+                const breed = allBreeds.find(b => b.id === dog.breedId);
+                const birthDate = new Date(dog.birthdate);
+                const today = new Date();
+                const ageWeeks = Math.floor((today - birthDate) / (7 * 24 * 60 * 60 * 1000));
+
+                return `
+                    <div class="bg-gray-50 rounded-lg p-6 border-l-4" style="border-color: #2E75B6;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold" style="color: #1B3A5C;">${dog.name}</h3>
+                                <p class="text-gray-600">${breed?.name || 'Ukjent rase'}</p>
+                            </div>
+                            <button onclick="removeDog(${dog.id})" class="text-gray-400 hover:text-red-600">✕</button>
+                        </div>
+                        <p class="text-sm text-gray-600 mb-3">Alder: <strong>${ageWeeks} uker</strong></p>
+                        <a href="breed.html?id=${dog.breedId}" class="text-blue-600 text-sm font-medium hover:underline">
+                            Se full guide →
+                        </a>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function displayFavorites() {
+            const list = document.getElementById('favoritesList');
+            const noFavorites = document.getElementById('noFavorites');
+
+            if (userFavorites.length === 0) {
+                list.innerHTML = '';
+                noFavorites.classList.remove('hidden');
+                return;
+            }
+
+            noFavorites.classList.add('hidden');
+            list.innerHTML = userFavorites.map(favoriteId => {
+                const breed = allBreeds.find(b => b.id === favoriteId);
+                return breed ? `
+                    <a href="breed.html?id=${breed.id}" class="bg-gray-50 rounded-lg p-6 text-center hover:shadow-lg transition">
+                        <div class="text-4xl mb-2">${breed.emoji}</div>
+                        <h3 class="font-bold" style="color: #1B3A5C;">${breed.name}</h3>
+                        <button onclick="removeFavorite('${favoriteId}'); event.preventDefault();" class="mt-2 text-sm text-red-600 hover:underline">Fjern</button>
+                    </a>
+                ` : '';
+            }).join('');
+        }
+
+        function removeFavorite(breedId) {
+            userFavorites = userFavorites.filter(f => f !== breedId);
+            saveUserData();
+            displayFavorites();
+        }
+
+        function displayQuizHistory() {
+            const list = document.getElementById('quizHistory');
+            const noHistory = document.getElementById('noQuizHistory');
+
+            if (quizHistory.length === 0) {
+                list.innerHTML = '';
+                noHistory.classList.remove('hidden');
+                return;
+            }
+
+            noHistory.classList.add('hidden');
+            list.innerHTML = quizHistory.map((quiz, idx) => {
+                const date = new Date(quiz.date).toLocaleDateString('no-NO');
+                return `
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-semibold" style="color: #1B3A5C;">Quiz tatt ${date}</p>
+                            <p class="text-sm text-gray-600">Beste match: ${quiz.topBreed?.name || 'Ukjent'}</p>
+                        </div>
+                        <button onclick="location.href='breed.html?id=${quiz.topBreed?.id}'" class="text-blue-600 font-medium hover:underline">
+                            Se resultat →
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveUserData() {
+            const user = JSON.parse(localStorage.getItem('pawUser') || '{}');
+            const data = {
+                dogs: userDogs,
+                favorites: userFavorites,
+                quizHistory: quizHistory
+            };
+            localStorage.setItem(`pawUserData_${user.uid}`, JSON.stringify(data));
+        }
+
+        function logout() {
+            localStorage.removeItem('pawUser');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

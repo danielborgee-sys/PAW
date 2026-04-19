@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAW - Hundens Guide fra Dag 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #1B3A5C 0%, #2E5A8C 100%);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(232, 54, 79, 0.15);
+        }
+
+        .breed-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .breed-card:hover {
+            border-color: #E8364F;
+            box-shadow: 0 12px 24px rgba(232, 54, 79, 0.12);
+        }
+
+        .timeline-item {
+            padding: 20px;
+            margin: 12px 0;
+            background: #F0F4F8;
+            border-left: 4px solid #2E75B6;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            background: #E8F0F8;
+            border-left-color: #E8364F;
+        }
+
+        .timeline-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .timeline-content.expanded {
+            max-height: 500px;
+            margin-top: 12px;
+        }
+
+        .quiz-option {
+            padding: 16px;
+            border: 2px solid #E0E0E0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: white;
+        }
+
+        .quiz-option:hover {
+            border-color: #2E75B6;
+            background: #F0F4F8;
+        }
+
+        .quiz-option.selected {
+            border-color: #E8364F;
+            background: rgba(232, 54, 79, 0.1);
+        }
+
+        .compatibility-bar {
+            background: #E0E0E0;
+            border-radius: 8px;
+            height: 8px;
+            overflow: hidden;
+        }
+
+        .compatibility-fill {
+            background: linear-gradient(90deg, #2E75B6, #E8364F);
+            height: 100%;
+            border-radius: 8px;
+            transition: width 0.5s ease;
+        }
+
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+
+        .section {
+            scroll-margin-top: 60px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+
+        .badge-energy {
+            background: #FEE2E7;
+            color: #E8364F;
+        }
+
+        .badge-size {
+            background: #E8F0F8;
+            color: #2E75B6;
+        }
+
+        .badge-family {
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-primary {
+            background: #E8364F;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #d1274f;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(232, 54, 79, 0.3);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1B3A5C;
+            border: 2px solid #1B3A5C;
+        }
+
+        .btn-secondary:hover {
+            background: #F0F4F8;
+            transform: translateY(-2px);
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #E0E0E0, transparent);
+        }
+    </style>
+</head>
+<body class="bg-white smooth-scroll">
+    <!-- NAVIGATION -->
+    <nav class="fixed top-0 left-0 right-0 bg-white border-b border-gray-200 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-3xl font-800 text-blue-900">
+                <span class="text-red-500">PAW</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#raser" class="text-gray-700 hover:text-red-500 font-500 transition">Alle raser</a>
+                <a href="#hvordan" class="text-gray-700 hover:text-red-500 font-500 transition">Hvordan fungerer det</a>
+                <a href="#quiz" class="text-gray-700 hover:text-red-500 font-500 transition">Quiz</a>
+                <a href="#newsletter" class="text-gray-700 hover:text-red-500 font-500 transition">Kontakt</a>
+            </div>
+            <button onclick="scrollToSection('quiz')" class="btn btn-primary">Ta quiz</button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-gradient text-white pt-32 pb-20 px-6 section">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-5xl md:text-6xl font-800 mb-6 leading-tight">
+                Følg hundens utvikling<br>
+                <span class="text-red-300">— uke for uke</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-12 leading-relaxed">
+                Europas mest presise raseguider. Velg din rase og se nøyaktig hva du kan forvente.
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <button onclick="scrollToSection('raser')" class="btn btn-primary text-lg">
+                    🔍 Finn din rase
+                </button>
+                <button onclick="scrollToSection('quiz')" class="btn btn-secondary text-lg">
+                    🎯 Ta quiz — hvilken hund passer deg?
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS (Early) -->
+    <section id="hvordan" class="py-20 px-6 bg-gray-50 section">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-800 text-center text-gray-900 mb-16">Slik fungerer PAW</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center">
+                    <div class="text-6xl mb-6">1️⃣</div>
+                    <h3 class="text-2xl font-700 text-gray-900 mb-4">Velg din rase</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Bla gjennom alle europeiske hunderaser med detaljert informasjon om temperament, størrelse og behov.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="text-6xl mb-6">2️⃣</div>
+                    <h3 class="text-2xl font-700 text-gray-900 mb-4">Følg ukesguiden</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Fra første dag til voksendom. Få konkrete tips for hvert stadium av hundenes liv.
+                    </p>
+                </div>
+                <div class="text-center">
+                    <div class="text-6xl mb-6">3️⃣</div>
+                    <h3 class="text-2xl font-700 text-gray-900 mb-4">Se hunden vokse</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Fra kullene fødes til de blir voksne. Forstå hver fase av utviklingen din hund.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BREED GRID -->
+    <section id="raser" class="py-20 px-6 section">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-800 text-gray-900 mb-8">Alle hunderaser</h2>
+
+            <!-- Search Bar -->
+            <div class="mb-12">
+                <input
+                    type="text"
+                    id="breedSearch"
+                    placeholder="Søk etter rase..."
+                    class="w-full px-6 py-4 border-2 border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 text-gray-900"
+                    onkeyup="filterBreeds()"
+                >
+            </div>
+
+            <div id="breedGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Breed cards will be inserted by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- BREED DETAIL VIEW (Labrador Example) -->
+    <section id="breedDetail" class="py-20 px-6 bg-gray-50 hidden section">
+        <div class="max-w-4xl mx-auto">
+            <button onclick="closeBreedDetail()" class="text-blue-600 hover:text-red-500 mb-8 font-600">← Tilbake til alle raser</button>
+
+            <div id="breedDetailContent">
+                <!-- Content will be inserted by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ SECTION -->
+    <section id="quiz" class="py-20 px-6 bg-gradient-to-b from-blue-50 to-white section">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl font-800 text-gray-900 mb-4 text-center">Hvilken hund passer deg?</h2>
+            <p class="text-gray-700 text-center mb-12 text-lg">
+                Svar på 8 spørsmål og få personaliserte raseforslag basert på ditt livsstil.
+            </p>
+
+            <div id="quizContainer">
+                <!-- Quiz will be inserted by JavaScript -->
+            </div>
+
+            <div id="quizResults" class="hidden">
+                <!-- Results will be inserted by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section id="newsletter" class="py-20 px-6 bg-gray-900 text-white section">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-4xl font-800 mb-4">Bli medlem av PAW-familjen</h2>
+            <p class="text-gray-300 mb-8 text-lg">
+                Få gratis sjekkliste for nye hundeeiere og ekspertips hver uke
+            </p>
+            <div class="flex flex-col md:flex-row gap-4">
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Din epostadresse..."
+                    class="flex-1 px-6 py-4 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-red-500"
+                >
+                <button class="btn btn-primary" onclick="subscribeNewsletter()">
+                    Abonner
+                </button>
+            </div>
+            <p class="text-gray-400 mt-6 text-sm">
+                ✓ Over 12.000 hundeeiere bruker allerede PAW
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-100 border-t border-gray-300 py-12 px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div>
+                <h3 class="font-700 text-gray-900 mb-4">PAW</h3>
+                <p class="text-gray-700 text-sm">Europas mest presise hundeprotokoller</p>
+            </div>
+            <div>
+                <h4 class="font-600 text-gray-900 mb-4">Ressurser</h4>
+                <ul class="space-y-2 text-sm text-gray-700">
+                    <li><a href="#" class="hover:text-red-500">Alle raser</a></li>
+                    <li><a href="#" class="hover:text-red-500">Quiz</a></li>
+                    <li><a href="#" class="hover:text-red-500">Blog</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-600 text-gray-900 mb-4">Selskap</h4>
+                <ul class="space-y-2 text-sm text-gray-700">
+                    <li><a href="#" class="hover:text-red-500">Om oss</a></li>
+                    <li><a href="#" class="hover:text-red-500">Kontakt</a></li>
+                    <li><a href="#" class="hover:text-red-500">Press</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-600 text-gray-900 mb-4">Sosiale medier</h4>
+                <div class="flex gap-4">
+                    <a href="#" class="text-gray-700 hover:text-red-500 text-2xl">📘</a>
+                    <a href="#" class="text-gray-700 hover:text-red-500 text-2xl">📷</a>
+                    <a href="#" class="text-gray-700 hover:text-red-500 text-2xl">𝕏</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto mt-12 pt-8 border-t border-gray-300 text-center text-gray-600 text-sm">
+            <p>&copy; 2026 PAW. Alle rettigheter forbeholdt.</p>
+        </div>
+    </footer>
+
+    <script>
+        // BREED DATA
+        const breeds = [
+            {
+                name: "Labrador Retriever",
+                emoji: "🦮",
+                traits: ["Vennlig", "Energisk", "Intelligent"],
+                compatibility: 95,
+                size: "Stor",
+                weight: "25-36 kg",
+                lifespan: "10-12 år",
+                energy: "Veldig høy",
+                familyFriendly: "Utmerket",
+                origin: "Canada",
+                description: "Labradors er verden's mest populære familiehund. De er lojale, intelligente og elsker vann.",
+                weeklyGuide: {
+                    "1-2": {
+                        title: "Forberedelse før valpen kommer",
+                        description: "Kjøp hundemat, hundekurv, leker og sikkerhetsutstyr. Etabler rutiner og forbered familien på ankomsten."
+                    },
+                    "8-10": {
+                        title: "Første uker hjemme",
+                        description: "Labradorvalper lærer raskt. Fokus på sosialisering, toaletttrening og første grunnleggende kommandoer. Gi mye kjærlighet og tålmodighet."
+                    },
+                    "11-16": {
+                        title: "Første fryktperiode",
+                        description: "Valpen kan bli forsiktig omkring nye ting. Eksponer den til varierte miljøer, mennesker og andre hunder på en positiv måte."
+                    },
+                    "17-24": {
+                        title: "Grunnleggende opplæring",
+                        description: "Tid for 'sit', 'stay', 'come'. Labradors er motivert av mat og oppmerksomhet. Korte treningsøkter 2-3 ganger daglig."
+                    },
+                    "25-52": {
+                        title: "Ungdomsfasen",
+                        description: "Labradors kan bli litt ufokuserte og energiske. Øk fysisk aktivitet til minimum 1-2 timer daglig. Avansert opplæring og sosial atferd."
+                    },
+                    "1-2 år": {
+                        title: "Voksen trening",
+                        description: "Labradors er naturlige apportører. Introduser hentinger, svømmingen og avanserte kommandoer. Mental stimulering er like viktig som fysisk."
+                    },
+                    "2+ år": {
+                        title: "Vedlikehold og helse",
+                        description: "Labrador er gjennomsnittlig 10-12 år. Årlig veterinærsjekk, dental omsorg og rimelig trening. Overvekt er vanlig - pass på fôringsstørrelse."
+                    }
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi (HD)",
+                    "Albue-leddsdysplasi (ED)",
+                    "Øyesykdommer",
+                    "Overvekt og fedmeproblemer"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 150-200g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 250-300g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 350-400g per måltid",
+                    "12+ mnd": "2 måltider daglig, 400-500g per måltid"
+                },
+                funFacts: [
+                    "Labradors har vanntette pels og elsker å svømme",
+                    "De brukes ofte som servicehunder og redningshunder",
+                    "Labradors ble oprindelig brukt til å hente fisk fra isula Newfoundland",
+                    "De har utrolig myk munn - kan bære egg uten å knuse det"
+                ]
+            },
+            {
+                name: "Golden Retriever",
+                emoji: "🐕",
+                traits: ["Kjærlig", "Tålmodig", "Intelligent"],
+                compatibility: 93,
+                size: "Stor",
+                weight: "25-34 kg",
+                lifespan: "10-12 år",
+                energy: "Høy",
+                familyFriendly: "Utmerket",
+                origin: "Skottland",
+                description: "Golden Retrievers er kjent for sitt gullaktige utseende og sitt gullaktige temperament.",
+                weeklyGuide: {
+                    "1-2": {
+                        title: "Forberedelse før valpen kommer",
+                        description: "Som med alle valper, forbered hjemmet. Golden Retrievers trenger masse plass og stimulering."
+                    },
+                    "8-10": {
+                        title: "Første uker hjemme",
+                        description: "Golden valper er sosiale og enkle å trene. Start sosialisering umiddelbart."
+                    },
+                    "11-16": {
+                        title: "Første fryktperiode",
+                        description: "Golden Retrievers er sjelden skarfredd, men ekspon dem til varierte erfaringer."
+                    },
+                    "17-24": {
+                        title: "Grunnleggende opplæring",
+                        description: "Veldig responsiv på positiv forsterking. Trenger mye sosial interaksjon."
+                    },
+                    "25-52": {
+                        title: "Ungdomsfasen",
+                        description: "Svært energisk fase. Daglig trening og aktivitet er essensielt."
+                    },
+                    "1-2 år": {
+                        title: "Voksen trening",
+                        description: "Golden Retrievers er utmerkede apportører. Introduser hentinger og agility."
+                    },
+                    "2+ år": {
+                        title: "Vedlikehold og helse",
+                        description: "Regelmessig børsting av pellsen. Årlig veterinærsjekk. Monitor for hofteleddsdysplasi."
+                    }
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Hjertesykdommer",
+                    "Kreft (relativt vanlig)",
+                    "Øyeproblemer"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 140-180g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 220-280g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 330-400g per måltid",
+                    "12+ mnd": "2 måltider daglig, 380-450g per måltid"
+                },
+                funFacts: [
+                    "Golden Retrievers ble opprinnelig avlet i Skottland fra hjemmehundvarianter",
+                    "De elsker vann og er excellent svømmere",
+                    "De er en av de mest tålmodige hunderasene for barn"
+                ]
+            },
+            {
+                name: "Schæferhund",
+                emoji: "🐕‍🦺",
+                traits: ["Intelligent", "Lojal", "Arbeidsvillig"],
+                compatibility: 85,
+                size: "Stor",
+                weight: "22-40 kg",
+                lifespan: "9-13 år",
+                energy: "Veldig høy",
+                familyFriendly: "Veldig god",
+                origin: "Tyskland",
+                description: "German Shepherds er svært intelligente og arbeidsvillige. Krever erfaring og dedikasjon.",
+                weeklyGuide: {
+                    "1-2": {
+                        title: "Forberedelse",
+                        description: "Planlegg extensiv sosialisering og mental stimulering fra dag én."
+                    },
+                    "8-10": {
+                        title: "Først hjemme",
+                        description: "Start sosialisering og grunnleggende lydighet umiddelbart."
+                    },
+                    "11-16": {
+                        title: "Fryktperiode",
+                        description: "Schæferhunder kan bli forsiktige. Ekspon til varierte stimuli på positiv måte."
+                    },
+                    "17-24": {
+                        title: "Opplæring",
+                        description: "Denne rasen elsker oppgaver. Introduser obedience, agility eller tracking."
+                    },
+                    "25-52": {
+                        title: "Ungdomsfase",
+                        description: "Enormt energisk. Trenger 2+ timer daglig aktivitet og mental stimulering."
+                    },
+                    "1-2 år": {
+                        title: "Voksen trening",
+                        description: "Velegnet for avansert opplæring. Mange blir service eller politi hunder."
+                    },
+                    "2+ år": {
+                        title: "Vedlikehold",
+                        description: "Fortsett regelmessig trening. Monitor for hofteleddsdysplasi og degenerativ myelopati."
+                    }
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Degenerativ myelopati (DM)",
+                    "Eksocrin pankreasinsuffisiens (EPI)",
+                    "Mageavdreining"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 160-220g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 260-340g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 400-500g per måltid",
+                    "12+ mnd": "2 måltider daglig, 450-550g per måltid"
+                },
+                funFacts: [
+                    "Schæferhunder var første rase som bruktes som øynene til blinde personer",
+                    "De brukes i politi og militær verden over",
+                    "De er ekstremt intelligente og kan lære hundrevis av kommandoer"
+                ]
+            },
+            {
+                name: "French Bulldog",
+                emoji: "🐂",
+                traits: ["Leken", "Selskapsvillig", "Intelligent"],
+                compatibility: 88,
+                size: "Liten",
+                weight: "8-14 kg",
+                lifespan: "10-12 år",
+                energy: "Moderat",
+                familyFriendly: "Utmerket",
+                origin: "Frankrike",
+                description: "Franske Bulldogger er små, livlige og veldig sosiale. Perfekt for leiligheter.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering og toaletttrening",
+                    "11-16": "Fryktperiode - mildt for denne rasen",
+                    "17-24": "Grunnleggende lydighet",
+                    "25-52": "Lek og sosialisering",
+                    "1-2 år": "Kontinuerlig sosialisering",
+                    "2+ år": "Fokus på luftveiapproblemet - holdes i kulde"
+                },
+                healthIssues: [
+                    "Andepusting (Brachycephalic Obstructive Airway Syndrome)",
+                    "Ryggsøyleproblemer",
+                    "Øreainfeksjoner",
+                    "Hudfoldallergi"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 50-75g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 75-100g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 100-130g per måltid",
+                    "12+ mnd": "2 måltider daglig, 120-150g per måltid"
+                },
+                funFacts: [
+                    "French Bulldogs ble opprinnelig avlet fra engelske bulldogger",
+                    "De er kjent som 'clowns' blant hundene for deres morsomme personlighet",
+                    "De er veldig dårlige svømmere på grunn av kroppen deres"
+                ]
+            },
+            {
+                name: "Cavalier King Charles",
+                emoji: "👑",
+                traits: ["Zart", "Kjærlig", "Selskapsdyrbar"],
+                compatibility: 92,
+                size: "Liten",
+                weight: "5-8 kg",
+                lifespan: "9-14 år",
+                energy: "Lav til moderat",
+                familyFriendly: "Utmerket",
+                origin: "Storbritannia",
+                description: "Cavalier King Charles Spaniels er eksepsjonelt venlige og elsker menneskelig selskap.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Mild sosialisering, fokus på kjærlighet",
+                    "11-16": "Gradvis eksponering",
+                    "17-24": "Grunnleggende opplæring",
+                    "25-52": "Sosial hund - søker alltid selskap",
+                    "1-2 år": "Voksen stilhet",
+                    "2+ år": "Hjertesjekk årlig - rase er utsatt"
+                },
+                healthIssues: [
+                    "Hjertelidelse (mitralklaffinsuffisiens)",
+                    "Otitt (øre-infeksjoner)",
+                    "Hundeepilepsie",
+                    "Syringohmyeleli"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 30-45g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 50-70g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 65-85g per måltid",
+                    "12+ mnd": "2 måltider daglig, 70-95g per måltid"
+                },
+                funFacts: [
+                    "De er oppkalt etter Kong Karl II av England som elsket rasen",
+                    "De er veldig lite aggressive eller territorial",
+                    "De får depression hvis de blir alene for lenge"
+                ]
+            },
+            {
+                name: "Border Collie",
+                emoji: "🐕‍🦺",
+                traits: ["Intelligent", "Energisk", "Fokusert"],
+                compatibility: 82,
+                size: "Mediumstor",
+                weight: "12-22 kg",
+                lifespan: "12-15 år",
+                energy: "Veldig høy",
+                familyFriendly: "God",
+                origin: "Storbritannia",
+                description: "Border Collies er verdens mest intelligente hunderase. Krever ekstensiv mental stimulering.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse - planlegg for intensiv aktivitet",
+                    "8-10": "Start sosialisering og treningsprogram",
+                    "11-16": "Introduser mentale utfordringer",
+                    "17-24": "Agility og obedience treninger",
+                    "25-52": "Avansert treninger - sheepherding eller flyball",
+                    "1-2 år": "Profesjonell treningsnivå",
+                    "2+ år": "Kontinuerlig utfordringer - behøver arbeid"
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Øyesykdommer",
+                    "Collie Eye Anomaly",
+                    "Epilepsie"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 80-120g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 130-180g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 200-250g per måltid",
+                    "12+ mnd": "2 måltider daglig, 220-280g per måltid"
+                },
+                funFacts: [
+                    "De kan lære en ny kommando på mindre enn 5 repetisjoner",
+                    "De brukes til å herding sau verden over",
+                    "De er vinnere av fleste hundsport konkurranser"
+                ]
+            },
+            {
+                name: "Siberian Husky",
+                emoji: "❄️",
+                traits: ["Energisk", "Uavhengig", "Pakkhund"],
+                compatibility: 78,
+                size: "Mediumstor",
+                weight: "16-27 kg",
+                lifespan: "12-14 år",
+                energy: "Veldig høy",
+                familyFriendly: "God",
+                origin: "Russland",
+                description: "Huskies er flotte, energiske og elsker kaldt vær. De trenger enormt mye trening.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering og toaletttrening",
+                    "11-16": "Sikkerhet - de stikker av",
+                    "17-24": "Pakk sosialisering og lydighet",
+                    "25-52": "Ekstensiv trening og aktivitet",
+                    "1-2 år": "Arbeidshusky eller sportshusky",
+                    "2+ år": "Vedlikehold av trening"
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Øyeproblemer",
+                    "Hyperthyroidisme",
+                    "Degenerativ myelopati"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 100-150g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 160-220g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 250-320g per måltid",
+                    "12+ mnd": "2 måltider daglig, 280-350g per måltid"
+                },
+                funFacts: [
+                    "De ble brukt av Chukchi-folket for å trekke sleder",
+                    "De er escape artists - trenger sterke gjerde",
+                    "De har dobbel pels som kastes enormt"
+                ]
+            },
+            {
+                name: "Beagle",
+                emoji: "🐶",
+                traits: ["Nysgjerrig", "Veslevill", "Snifferhund"],
+                compatibility: 85,
+                size: "Liten",
+                weight: "9-15 kg",
+                lifespan: "12-15 år",
+                energy: "Høy",
+                familyFriendly: "Utmerket",
+                origin: "Storbritannia",
+                description: "Beagles er små, vitale og styrt av nesen. De elsker å sniffe og løbe etter dyr.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering og sikker håndtering",
+                    "11-16": "Lekking kan begynne",
+                    "17-24": "Lydighet med positiv forsterking",
+                    "25-52": "Sniff spill og sportraning",
+                    "1-2 år": "Voksen stabilitet",
+                    "2+ år": "Fortsett stimulering"
+                },
+                healthIssues: [
+                    "Øre-infeksjoner",
+                    "Epilepsie",
+                    "Hjerte-problemer",
+                    "Degenerativ disc sykdom"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 40-60g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 70-90g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 100-130g per måltid",
+                    "12+ mnd": "2 måltider daglig, 110-150g per måltid"
+                },
+                funFacts: [
+                    "Beagles har 220 millioner luktreseptorer",
+                    "De ble brukt som hare jegere i Storbritannia",
+                    "De er notorisk vanskelig å husktrene på grunn av nesen"
+                ]
+            },
+            {
+                name: "Rottweiler",
+                emoji: "💪",
+                traits: ["Selvtillitsfull", "Lojal", "Beskyttende"],
+                compatibility: 80,
+                size: "Stor",
+                weight: "43-50 kg",
+                lifespan: "8-11 år",
+                energy: "Moderat til høy",
+                familyFriendly: "God",
+                origin: "Tyskland",
+                description: "Rottweilers er kraftige, intelligente og lojale. De trenger erfaren eier og sosialisering.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse - planlegg for stor hund",
+                    "8-10": "Intensiv sosialisering",
+                    "11-16": "Fortsett sosialisering med mennesker og dyr",
+                    "17-24": "Lydighet og grenser",
+                    "25-52": "Kontinuerlig sosialisering",
+                    "1-2 år": "Voksen trening",
+                    "2+ år": "Vedlikehold av atferd"
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Albue-leddsdysplasi",
+                    "Hjertesykdommer",
+                    "Øyeproblemer"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 200-280g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 350-440g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 500-600g per måltid",
+                    "12+ mnd": "2 måltider daglig, 550-650g per måltid"
+                },
+                funFacts: [
+                    "De ble brukt til å drive husdyr og vokte eiendommer",
+                    "De er veldig sensitive på stemmen din",
+                    "De er naturlig beskyttende uten aggressjon når riktig sosialisert"
+                ]
+            },
+            {
+                name: "Dachshund",
+                emoji: "🌭",
+                traits: ["Modig", "Lekendes", "Hengivent"],
+                compatibility: 87,
+                size: "Liten",
+                weight: "4-9 kg",
+                lifespan: "12-16 år",
+                energy: "Moderat",
+                familyFriendly: "Veldig god",
+                origin: "Tyskland",
+                description: "Dachshunds er små med lange kropper og store personligheter. De er perfekte for leiligheter.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering og rygg sikkerhet",
+                    "11-16": "Toaletttrening kan være utfordrende",
+                    "17-24": "Lydighet trening",
+                    "25-52": "Lek og utforsking",
+                    "1-2 år": "Voksen modning",
+                    "2+ år": "Rygg sikkerhet livet gjennom"
+                },
+                healthIssues: [
+                    "Intervertebral disc disease (IVDD)",
+                    "Epilepsie",
+                    "Øyeproblemer",
+                    "Tannsproblemer"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 25-40g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 45-60g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 55-75g per måltid",
+                    "12+ mnd": "2 måltider daglig, 65-85g per måltid"
+                },
+                funFacts: [
+                    "Dachshunds ble avlet til å jage dasser (badgers) - derav navnet",
+                    "De har utrolig sterk nese",
+                    "De er kjent for å være stubborn men villig til å please"
+                ]
+            },
+            {
+                name: "Pudel",
+                emoji: "🐩",
+                traits: ["Intelligent", "Leken", "Lojal"],
+                compatibility: 90,
+                size: "Variabel",
+                weight: "3-70 kg (avhengig av størrelse)",
+                lifespan: "12-15 år",
+                energy: "Moderat til høy",
+                familyFriendly: "Utmerket",
+                origin: "Tyskland/Frankrike",
+                description: "Puddeler er intelligente, atletiske og hypoallergeniske. De kommer i tre størrelser.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering",
+                    "11-16": "Fortsett sosialisering",
+                    "17-24": "Opplæring - de elsker å lære",
+                    "25-52": "Agility og sportsaktiviteter",
+                    "1-2 år": "Avansert treninger",
+                    "2+ år": "Vedlikehold - de trenger grooming"
+                },
+                healthIssues: [
+                    "Hip Dysplasia",
+                    "Øyeproblemer",
+                    "Bloat",
+                    "Epilepsie"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3-4 måltider daglig, variabel per størrelse",
+                    "4-6 mnd": "2-3 måltider daglig, variabel per størrelse",
+                    "6-12 mnd": "2 måltider daglig, variabel per størrelse",
+                    "12+ mnd": "1-2 måltider daglig, variabel per størrelse"
+                },
+                funFacts: [
+                    "Puddeler er den andre mest intelligente hunderasen",
+                    "De ble opprinnelig brukt som vannjegere",
+                    "De er hypoallergeniske på grunn av faktisk hårtype"
+                ]
+            },
+            {
+                name: "Boxer",
+                emoji: "🥊",
+                traits: ["Energisk", "Leken", "Beskyttende"],
+                compatibility: 86,
+                size: "Stor",
+                weight: "25-32 kg",
+                lifespan: "10-12 år",
+                energy: "Høy",
+                familyFriendly: "Utmerket",
+                origin: "Tyskland",
+                description: "Boxers er kraftige, leken og dypt familieorienterte. De elsker mennesker og trening.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering og lek",
+                    "11-16": "Fortsett sosialisering",
+                    "17-24": "Lydighet og grenser",
+                    "25-52": "Leken og aktivitet",
+                    "1-2 år": "Kraft oppbygger",
+                    "2+ år": "Vedlikehold"
+                },
+                healthIssues: [
+                    "Hjertesykdommer",
+                    "Hofteleddsdysplasi",
+                    "Bloat",
+                    "Kreft"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 150-200g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 250-300g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 350-400g per måltid",
+                    "12+ mnd": "2 måltider daglig, 380-450g per måltid"
+                },
+                funFacts: [
+                    "Boxers ble avlet fra bulldog og mastiffer",
+                    "De er kjent for å 'bokse' med sine forben når de leker",
+                    "De har enormt med kjærlighet for barn"
+                ]
+            },
+            {
+                name: "Jack Russell Terrier",
+                emoji: "🎯",
+                traits: ["Energisk", "Intelligent", "Modig"],
+                compatibility: 80,
+                size: "Liten",
+                weight: "3-6 kg",
+                lifespan: "13-16 år",
+                energy: "Veldig høy",
+                familyFriendly: "God",
+                origin: "Storbritannia",
+                description: "Jack Russells er små men kraftige. De er full av energi og krever betydelig stimulering.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering",
+                    "11-16": "Lek og stimulering",
+                    "17-24": "Lydighet trening",
+                    "25-52": "Sport aktiviteter",
+                    "1-2 år": "Vedlikehold",
+                    "2+ år": "Fortsett aktivitet"
+                },
+                healthIssues: [
+                    "Linsedislokasjon",
+                    "Epilepsie",
+                    "Tannsproblemer",
+                    "Patella Luxation"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 30-45g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 50-70g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 65-85g per måltid",
+                    "12+ mnd": "1-2 måltider daglig, 70-95g per måltid"
+                },
+                funFacts: [
+                    "De ble avlet for å jage reven",
+                    "De er ekstremt fleksible og kan komme gjennom veldig små hull",
+                    "De har enormt med personlighet i liten pakke"
+                ]
+            },
+            {
+                name: "Bernese Mountain Dog",
+                emoji: "⛰️",
+                traits: ["Lojal", "Inteligent", "Kjærlig"],
+                compatibility: 91,
+                size: "Stor",
+                weight: "36-50 kg",
+                lifespan: "7-10 år",
+                energy: "Moderat til høy",
+                familyFriendly: "Utmerket",
+                origin: "Sveits",
+                description: "Bernese Mountain Dogs er vakre, lojale og kjærlige familiekompanjonger.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering",
+                    "11-16": "Fortsett sosialisering",
+                    "17-24": "Lydighet trening",
+                    "25-52": "Aktivitet og sosialisering",
+                    "1-2 år": "Voksen modning",
+                    "2+ år": "Vedlikehold"
+                },
+                healthIssues: [
+                    "Hofteleddsdysplasi",
+                    "Albue-leddsdysplasi",
+                    "Bloat",
+                    "Linsdislokasjon"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "4 måltider daglig, 200-260g per måltid",
+                    "4-6 mnd": "3 måltider daglig, 320-400g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 450-550g per måltid",
+                    "12+ mnd": "2 måltider daglig, 500-600g per måltid"
+                },
+                funFacts: [
+                    "De var opprinnelig brukt til å travers alpene",
+                    "De elsker kulde og snø",
+                    "De har karakteristisk tricolor pelsfarger"
+                ]
+            },
+            {
+                name: "Corgi",
+                emoji: "👑",
+                traits: ["Leken", "Intelligent", "Stolt"],
+                compatibility: 89,
+                size: "Liten",
+                weight: "10-15 kg",
+                lifespan: "12-13 år",
+                energy: "Moderat til høy",
+                familyFriendly: "Utmerket",
+                origin: "Wales",
+                description: "Corgis er små med lange kropper, store personligheter og kongeleg arv.",
+                weeklyGuide: {
+                    "1-2": "Forberedelse",
+                    "8-10": "Sosialisering",
+                    "11-16": "Fortsett sosialisering",
+                    "17-24": "Lydighet trening",
+                    "25-52": "Lek og aktivitet",
+                    "1-2 år": "Voksen modning",
+                    "2+ år": "Vedlikehold"
+                },
+                healthIssues: [
+                    "Intervertebral disc disease",
+                    "Hofteleddsdysplasi",
+                    "Øyeproblemer",
+                    "Epilepsie"
+                ],
+                feedingGuide: {
+                    "8-16 uker": "3 måltider daglig, 50-70g per måltid",
+                    "4-6 mnd": "2 måltider daglig, 80-110g per måltid",
+                    "6-12 mnd": "2 måltider daglig, 110-140g per måltid",
+                    "12+ mnd": "2 måltider daglig, 130-160g per måltid"
+                },
+                funFacts: [
+                    "Corgis ble favoritter av dronning Elizabeth II",
+                    "De ble brukt til å herdes storfe",
+                    "De har kort ben men supraksyelig raskhet"
+                ]
+            }
+        ];
+
+        // Initialize breed grid
+        function initializeBreedGrid() {
+            const grid = document.getElementById('breedGrid');
+            grid.innerHTML = breeds.map((breed, index) => `
+                <div class="breed-card card-hover" onclick="showBreedDetail(${index})">
+                    <div class="text-6xl mb-4">${breed.emoji}</div>
+                    <h3 class="text-2xl font-700 text-gray-900 mb-3">${breed.name}</h3>
+                    <div class="mb-4">
+                        ${breed.traits.map(trait => `<span class="badge badge-family">${trait}</span>`).join('')}
+                    </div>
+                    <div class="compatibility-bar mb-3">
+                        <div class="compatibility-fill" style="width: ${breed.compatibility}%"></div>
+                    </div>
+                    <p class="text-sm text-gray-600">Familievennlig: ${breed.compatibility}%</p>
+                </div>
+            `).join('');
+        }
+
+        // Filter breeds
+        function filterBreeds() {
+            const searchTerm = document.getElementById('breedSearch').value.toLowerCase();
+            const cards = document.querySelectorAll('.breed-card');
+
+            cards.forEach(card => {
+                const name = card.querySelector('h3').textContent.toLowerCase();
+                if (name.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Show breed detail
+        function showBreedDetail(index) {
+            const breed = breeds[index];
+            const detail = document.getElementById('breedDetail');
+            const content = document.getElementById('breedDetailContent');
+
+            let timelineHTML = '';
+            for (const [period, info] of Object.entries(breed.weeklyGuide)) {
+                const isString = typeof info === 'string';
+                const title = isString ? info : info.title;
+                const description = isString ? '' : info.description;
+
+                timelineHTML += `
+                    <div class="timeline-item" onclick="toggleTimeline(event)">
+                        <h4 class="font-600 text-gray-900 cursor-pointer">${period}: ${title}</h4>
+                        ${description ? `
+                            <div class="timeline-content">
+                                <p class="text-gray-700 mt-4">${description}</p>
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }
+
+            const feedingHTML = Object.entries(breed.feedingGuide)
+                .map(([period, amount]) => `<li class="text-gray-700"><strong>${period}:</strong> ${amount}</li>`)
+                .join('');
+
+            const healthHTML = breed.healthIssues
+                .map(issue => `<li class="text-gray-700">• ${issue}</li>`)
+                .join('');
+
+            const factsHTML = breed.funFacts
+                .map(fact => `<li class="text-gray-700">• ${fact}</li>`)
+                .join('');
+
+            content.innerHTML = `
+                <div class="mb-12">
+                    <div class="flex items-center gap-6 mb-8">
+                        <div class="text-8xl">${breed.emoji}</div>
+                        <div>
+                            <h1 class="text-4xl font-800 text-gray-900">${breed.name}</h1>
+                            <p class="text-xl text-gray-600 mt-2">${breed.origin}</p>
+                        </div>
+                    </div>
+                    <p class="text-lg text-gray-700 mb-8">${breed.description}</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12 bg-white p-8 rounded-lg border border-gray-200">
+                    <div>
+                        <p class="text-sm text-gray-600 font-600 mb-2">STØRRELSE</p>
+                        <p class="text-lg font-700 text-gray-900">${breed.size}</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600 font-600 mb-2">VEKT</p>
+                        <p class="text-lg font-700 text-gray-900">${breed.weight}</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600 font-600 mb-2">LEVETID</p>
+                        <p class="text-lg font-700 text-gray-900">${breed.lifespan}</p>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-600 font-600 mb-2">ENERGI</p>
+                        <p class="text-lg font-700 text-gray-900">${breed.energy}</p>
+                    </div>
+                </div>
+
+                <h2 class="text-3xl font-800 text-gray-900 mb-6">📅 Ukesvis Utviklings Guide</h2>
+                <p class="text-gray-700 mb-6">Klikk for å se detaljer for hver fase:</p>
+                <div class="space-y-4 mb-12">
+                    ${timelineHTML}
+                </div>
+
+                <h2 class="text-3xl font-800 text-gray-900 mb-6">🍽️ Fôrveiledning</h2>
+                <ul class="space-y-3 mb-12">
+                    ${feedingHTML}
+                </ul>
+
+                <h2 class="text-3xl font-800 text-gray-900 mb-6">🏥 Vanlige Helseproblem</h2>
+                <ul class="space-y-2 mb-12">
+                    ${healthHTML}
+                </ul>
+
+                <h2 class="text-3xl font-800 text-gray-900 mb-6">🎉 Visste du at...</h2>
+                <ul class="space-y-2">
+                    ${factsHTML}
+                </ul>
+            `;
+
+            detail.classList.remove('hidden');
+            detail.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Toggle timeline expansion
+        function toggleTimeline(event) {
+            const item = event.currentTarget;
+            const content = item.querySelector('.timeline-content');
+            if (content) {
+                content.classList.toggle('expanded');
+            }
+        }
+
+        // Close breed detail
+        function closeBreedDetail() {
+            document.getElementById('breedDetail').classList.add('hidden');
+            scrollToSection('raser');
+        }
+
+        // QUIZ LOGIC
+        const quizQuestions = [
+            {
+                question: "Hva er din boendemiljø?",
+                options: [
+                    { text: "Leilighet i by", score: { smallBreeds: 3, largeBreeds: -2 } },
+                    { text: "Hus med lite område", score: { smallBreeds: 2, largeBreeds: 1 } },
+                    { text: "Hus med stort område", score: { smallBreeds: 1, largeBreeds: 3 } },
+                    { text: "Farm eller land", score: { smallBreeds: 0, largeBreeds: 3 } }
+                ]
+            },
+            {
+                question: "Hvor energisk er du?",
+                options: [
+                    { text: "Lav - jeg foretrekker stille aktiviteter", score: { lowEnergy: 3, highEnergy: -2 } },
+                    { text: "Moderat - lik balanse mellom aktivitet og hvil", score: { lowEnergy: 1, highEnergy: 1 } },
+                    { text: "Høy - jeg er aktiv daglig", score: { lowEnergy: -1, highEnergy: 3 } },
+                    { text: "Veldig høy - jeg er atlet eller veldig sporty", score: { lowEnergy: -2, highEnergy: 3 } }
+                ]
+            },
+            {
+                question: "Din hundeerfarelse?",
+                options: [
+                    { text: "Første gangs hundeeier", score: { easy: 3, difficult: -2 } },
+                    { text: "Jeg har hatt hund før", score: { easy: 2, difficult: 1 } },
+                    { text: "Erfaren hundeeier", score: { easy: 1, difficult: 2 } },
+                    { text: "Veldig erfaren (inkl. trening/viser)", score: { easy: 0, difficult: 3 } }
+                ]
+            },
+            {
+                question: "Familiestatus?",
+                options: [
+                    { text: "Jeg bor alene", score: { familyFriendly: 0 } },
+                    { text: "Jeg bor med partner", score: { familyFriendly: 1 } },
+                    { text: "Jeg har små barn (0-6)", score: { veryFamilyFriendly: 3 } },
+                    { text: "Jeg har eldre barn (7+)", score: { familyFriendly: 2 } }
+                ]
+            },
+            {
+                question: "Hvor mange timer daglig kan du tilbringe med hunden?",
+                options: [
+                    { text: "Mindre enn 1 time", score: { independent: 3, needy: -3 } },
+                    { text: "1-2 timer", score: { independent: 1, needy: 0 } },
+                    { text: "2-4 timer", score: { independent: 0, needy: 2 } },
+                    { text: "4+ timer", score: { independent: -2, needy: 3 } }
+                ]
+            },
+            {
+                question: "Foretrukken hundestørrelse?",
+                options: [
+                    { text: "Liten (under 10 kg)", score: { smallBreeds: 3, largeBreeds: -2 } },
+                    { text: "Liten-medium (10-20 kg)", score: { smallBreeds: 2, largeBreeds: 0 } },
+                    { text: "Medium-stor (20-35 kg)", score: { smallBreeds: 0, largeBreeds: 2 } },
+                    { text: "Stor (over 35 kg)", score: { smallBreeds: -2, largeBreeds: 3 } }
+                ]
+            },
+            {
+                question: "Grooming toleranse?",
+                options: [
+                    { text: "Jeg elsker å pleie hunder", score: { highGrooming: 3, lowGrooming: -1 } },
+                    { text: "Jeg skjemmes ikke", score: { highGrooming: 1, lowGrooming: 1 } },
+                    { text: "Jeg foretrekker minimal pleie", score: { highGrooming: -1, lowGrooming: 3 } },
+                    { text: "Jeg ønsker profesjonell grooming", score: { highGrooming: 2, lowGrooming: 2 } }
+                ]
+            },
+            {
+                question: "Støytolerance i hjemmet?",
+                options: [
+                    { text: "Jeg elsker det når det er aktivt", score: { vocal: 3, quiet: -1 } },
+                    { text: "Jeg er OK med normal aktivitet", score: { vocal: 1, quiet: 1 } },
+                    { text: "Jeg foretrekker stillhet", score: { vocal: -1, quiet: 3 } },
+                    { text: "Jeg trenger veldig stille miljø", score: { vocal: -2, quiet: 3 } }
+                ]
+            }
+        ];
+
+        let currentQuizQuestion = 0;
+        let quizScores = {};
+
+        function initializeQuiz() {
+            const container = document.getElementById('quizContainer');
+            showQuizQuestion();
+        }
+
+        function showQuizQuestion() {
+            const container = document.getElementById('quizContainer');
+            if (currentQuizQuestion >= quizQuestions.length) {
+                showQuizResults();
+                return;
+            }
+
+            const question = quizQuestions[currentQuizQuestion];
+            const progress = ((currentQuizQuestion + 1) / quizQuestions.length) * 100;
+
+            let html = `
+                <div class="mb-8">
+                    <div class="mb-4">
+                        <p class="text-sm text-gray-600 font-600">Spørsmål ${currentQuizQuestion + 1} av ${quizQuestions.length}</p>
+                        <div class="compatibility-bar mt-2">
+                            <div class="compatibility-fill" style="width: ${progress}%"></div>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-700 text-gray-900 mb-8">${question.question}</h3>
+                    <div class="space-y-3">
+            `;
+
+            question.options.forEach((option, index) => {
+                html += `
+                    <button onclick="answerQuiz(${index})" class="quiz-option w-full text-left">
+                        <div class="flex items-center">
+                            <div class="w-6 h-6 rounded-full border-2 border-gray-400 mr-4"></div>
+                            <span class="font-500 text-gray-900">${option.text}</span>
+                        </div>
+                    </button>
+                `;
+            });
+
+            html += `</div></div>`;
+            container.innerHTML = html;
+        }
+
+        function answerQuiz(optionIndex) {
+            const question = quizQuestions[currentQuizQuestion];
+            const option = question.options[optionIndex];
+
+            // Add scores
+            for (const [key, value] of Object.entries(option.score)) {
+                quizScores[key] = (quizScores[key] || 0) + value;
+            }
+
+            currentQuizQuestion++;
+            showQuizQuestion();
+        }
+
+        function showQuizResults() {
+            // Map scores to breeds
+            const breedScores = {};
+
+            breeds.forEach(breed => {
+                let score = 0;
+
+                // Simple scoring based on breed characteristics
+                if (breed.size === "Liten" && quizScores.smallBreeds > 0) score += quizScores.smallBreeds || 0;
+                if (breed.size === "Stor" && quizScores.largeBreeds > 0) score += quizScores.largeBreeds || 0;
+
+                if (breed.energy === "Lav til moderat" || breed.energy === "Moderat") {
+                    score += quizScores.lowEnergy || 0;
+                } else if (breed.energy === "Høy" || breed.energy === "Veldig høy") {
+                    score += quizScores.highEnergy || 0;
+                }
+
+                score += breed.compatibility || 0;
+
+                breedScores[breed.name] = score;
+            });
+
+            const sorted = Object.entries(breedScores)
+                .sort((a, b) => b[1] - a[1])
+                .slice(0, 3);
+
+            let resultsHTML = `
+                <div class="bg-gradient-to-br from-blue-50 to-red-50 rounded-xl p-8 mb-12">
+                    <h3 class="text-3xl font-800 text-gray-900 mb-2 text-center">Dine perfekte raser</h3>
+                    <p class="text-center text-gray-700 text-lg">Basert på svarene dine, her er de tre beste matchene:</p>
+                </div>
+
+                <div class="space-y-6 mb-12">
+            `;
+
+            sorted.forEach(([breedName, score], index) => {
+                const breed = breeds.find(b => b.name === breedName);
+                const adjustedScore = Math.min(100, Math.max(50, (score + 150) / 3));
+
+                resultsHTML += `
+                    <div class="bg-white border-2 border-gray-200 rounded-lg p-6 hover:border-red-400 transition">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-4">
+                                <div class="text-5xl">${breed.emoji}</div>
+                                <div>
+                                    <p class="text-sm text-gray-600 font-600">Match #${index + 1}</p>
+                                    <h4 class="text-2xl font-700 text-gray-900">${breed.name}</h4>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <p class="text-3xl font-800 text-red-500">${Math.round(adjustedScore)}%</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">${breed.description}</p>
+                        <button onclick="viewBreedFromQuiz('${breedName}')" class="btn btn-primary">
+                            Se fullstendig profil
+                        </button>
+                    </div>
+                `;
+            });
+
+            resultsHTML += `
+                </div>
+                <button onclick="resetQuiz()" class="btn btn-secondary w-full py-3 text-lg">
+                    Ta quiz på nytt
+                </button>
+            `;
+
+            document.getElementById('quizContainer').classList.add('hidden');
+            document.getElementById('quizResults').innerHTML = resultsHTML;
+            document.getElementById('quizResults').classList.remove('hidden');
+        }
+
+        function viewBreedFromQuiz(breedName) {
+            const breedIndex = breeds.findIndex(b => b.name === breedName);
+            showBreedDetail(breedIndex);
+        }
+
+        function resetQuiz() {
+            currentQuizQuestion = 0;
+            quizScores = {};
+            document.getElementById('quizContainer').classList.remove('hidden');
+            document.getElementById('quizResults').classList.add('hidden');
+            showQuizQuestion();
+        }
+
+        function subscribeNewsletter() {
+            const email = document.getElementById('newsletterEmail').value;
+            if (email && email.includes('@')) {
+                alert('Takk for at du abonnerte! Sjekk innboksen din for bekreftelse.');
+                document.getElementById('newsletterEmail').value = '';
+            } else {
+                alert('Vennligst skriv inn en gyldig epostadresse.');
+            }
+        }
+
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeBreedGrid();
+            initializeQuiz();
+        });
+    </script>
+</body>
+</html>

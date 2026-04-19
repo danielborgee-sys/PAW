@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finn din rase - Quiz - PAW</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        body { background: #F0F4F8; }
+        .answer-option {
+            transition: all 0.3s ease;
+        }
+        .answer-option:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        }
+        .answer-option.selected {
+            background-color: #2E75B6;
+            color: white;
+            box-shadow: 0 8px 20px rgba(46, 117, 182, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <span class="text-3xl font-bold" style="color: #1B3A5C;">🐾</span>
+                    <span class="text-2xl font-bold" style="color: #1B3A5C;">PAW</span>
+                </a>
+                <a href="index.html" class="text-gray-700 hover:text-blue-600">← Tilbake</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Quiz Container -->
+    <div class="pt-24 pb-12 px-4">
+        <div class="max-w-3xl mx-auto">
+            <!-- Progress Bar -->
+            <div class="mb-8">
+                <div class="flex justify-between mb-2">
+                    <span class="text-sm font-semibold" style="color: #1B3A5C;">Spørsmål <span id="currentQuestion">1</span> av <span id="totalQuestions">10</span></span>
+                    <span class="text-sm text-gray-600" id="progressPercent">10%</span>
+                </div>
+                <div class="w-full bg-gray-300 rounded-full h-3 overflow-hidden">
+                    <div id="progressBar" class="h-full transition-all duration-500" style="background-color: #2E75B6; width: 10%;"></div>
+                </div>
+            </div>
+
+            <!-- Question Section -->
+            <div id="quizSection" class="bg-white rounded-lg shadow-lg p-8">
+                <h2 id="questionText" class="text-2xl font-bold mb-8 text-center" style="color: #1B3A5C;">Spørsmål</h2>
+
+                <div id="answersContainer" class="grid gap-4">
+                    <!-- Answers will be inserted here -->
+                </div>
+
+                <div class="flex justify-between mt-8">
+                    <button id="prevBtn" class="px-6 py-2 rounded-lg font-semibold transition" style="background-color: #ccc; color: #666;">
+                        Forrige
+                    </button>
+                    <button id="nextBtn" class="px-6 py-2 rounded-lg font-semibold text-white transition" style="background-color: #2E75B6;">
+                        Neste
+                    </button>
+                </div>
+            </div>
+
+            <!-- Results Section (Hidden by default) -->
+            <div id="resultsSection" class="hidden bg-white rounded-lg shadow-lg p-8">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold mb-2" style="color: #1B3A5C;">Dine resultater!</h2>
+                    <p class="text-gray-600">Her er de tre beste rasene for deg</p>
+                </div>
+
+                <div id="resultsContainer" class="space-y-6 mb-8">
+                    <!-- Results will be inserted here -->
+                </div>
+
+                <div class="bg-blue-50 border-l-4 border-blue-600 p-4 mb-8">
+                    <p class="text-blue-900"><strong>Tip:</strong> Klikk på rasenavnet for å se en detaljert guide med oppdrett- og pleietips!</p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button id="shareBtn" class="flex-1 px-6 py-3 rounded-lg font-semibold text-white bg-blue-600 hover:bg-blue-700 transition">
+                        Del resultatet
+                    </button>
+                    <button id="retakeBtn" class="flex-1 px-6 py-3 rounded-lg font-semibold text-white" style="background-color: #E8364F;">
+                        Ta quizen igjen
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 mt-16">
+        <div class="max-w-6xl mx-auto text-center text-gray-400 text-sm">
+            <p>&copy; 2024 PAW - Hunderaseguide.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
